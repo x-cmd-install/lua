@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,487 · **Forks**: 2,033 · **Open issues**: 0 · **Contributors**: 6
+- **Stars**: 10,489 · **Forks**: 2,034 · **Open issues**: 0 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 8 |
-| last60d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 15 |
-| 90d | 2026-08-30 | 0 | 0 | 0 | 0 | 0 | 20 |
-| last180d | 2026-06-01 | 1 | 0 | 0 | 0 | 0 | 29 |
-| 360d | 2025-12-03 | 2 | 0 | 0 | 0 | 0 | 67 |
-| last720d | 2024-12-08 | 3 | 0 | 0 | 0 | 0 | 207 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 8 |
+| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 15 |
+| 90d | 2026-08-31 | 0 | 0 | 0 | 0 | 0 | 20 |
+| last180d | 2026-06-02 | 1 | 0 | 0 | 0 | 0 | 29 |
+| 360d | 2025-12-04 | 2 | 0 | 0 | 0 | 0 | 67 |
+| last720d | 2024-12-09 | 3 | 0 | 0 | 0 | 0 | 207 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for lua lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:29:05Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:00:14Z._
