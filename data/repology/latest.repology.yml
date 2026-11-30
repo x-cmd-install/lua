@@ -1,18 +1,14 @@
-- repo: ptxdist
-  srcname: lua
-  visiblename: lua
-  version: 5.5.1
-  origversion: null
-  status: newest
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: lua54
+  binname: lua54
+  visiblename: lua54
+  version: 5.4.9
+  origversion: 5.4.9-1
+  status: legacy
+  summary: Powerful lightweight programming language designed for extending applications
   licenses:
     - MIT
-- repo: aix_osp
-  srcname: lua
-  visiblename: lua
-  version: 5.3.5
-  origversion: 5.3.5-1
-  status: outdated
-  vulnerable: true
 - repo: aixtoolbox
   srcname: lua
   visiblename: lua
@@ -24,6 +20,115 @@
     - MIT
   categories:
     - Development/Languages
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: lua
+  binname: lua
+  visiblename: lua
+  version: 5.5.1
+  origversion: 5.5.1-1
+  status: newest
+  summary: Powerful lightweight programming language designed for extending applications
+  licenses:
+    - MIT
+- repo: xrepo
+  srcname: lua
+  visiblename: lua
+  version: 5.4.6
+  origversion: null
+  status: legacy
+  summary: A powerful, efficient, lightweight, embeddable scripting language.
+- repo: xrepo
+  srcname: lua
+  visiblename: lua
+  version: 5.4.7
+  origversion: null
+  status: legacy
+  summary: A powerful, efficient, lightweight, embeddable scripting language.
+- repo: xrepo
+  srcname: lua
+  visiblename: lua
+  version: 5.4.8
+  origversion: null
+  status: outdated
+  summary: A powerful, efficient, lightweight, embeddable scripting language.
+- repo: xrepo
+  srcname: lua
+  visiblename: lua
+  version: 5.5.0
+  origversion: null
+  status: legacy
+  summary: A powerful, efficient, lightweight, embeddable scripting language.
+- repo: xrepo
+  srcname: lua
+  visiblename: lua
+  version: 5.5.1
+  origversion: null
+  status: newest
+  summary: A powerful, efficient, lightweight, embeddable scripting language.
+- repo: ptxdist
+  srcname: lua
+  visiblename: lua
+  version: 5.5.1
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
+- repo: raspbian_testing
+  subrepo: main
+  srcname: lua5.4
+  binnames:
+    - lua5.4
+    - liblua5.4-dev
+    - liblua5.4-0
+  visiblename: lua5.4
+  version: 5.4.9
+  origversion: 5.4.9-2
+  status: legacy
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - sgolovan@debian.org
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: lua5.5
+  binnames:
+    - lua5.5
+    - liblua5.5-dev
+    - liblua5.5-0
+  visiblename: lua5.5
+  version: 5.5.1
+  origversion: 5.5.1-2
+  status: newest
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - sgolovan@debian.org
+  categories:
+    - libs
+- repo: homebrew
+  srcname: lua
+  visiblename: lua
+  version: 5.5.1
+  origversion: null
+  status: newest
+  summary: Powerful, lightweight programming language
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: lua5.5
+  binnames:
+    - lua5.5
+    - liblua5.5-dev
+    - liblua5.5-0
+  visiblename: lua5.5
+  version: 5.5.1
+  origversion: 5.5.1-2
+  status: newest
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - sgolovan@debian.org
+  categories:
+    - libs
 - repo: aerynos
   srcname: lua
   visiblename: lua
@@ -72,13 +177,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: aix_osp
-  srcname: lua
-  visiblename: lua
-  version: 5.1.4
-  origversion: 5.1.4-1
-  status: legacy
-  vulnerable: true
 - repo: alpine_3_17
   subrepo: main
   srcname: lua5.4
@@ -108,6 +206,19 @@
 - repo: alpine_3_18
   subrepo: main
   srcname: lua5.4
+  binname: lua5.4-libs
+  visiblename: lua5.4-libs
+  version: 5.4.6
+  origversion: 5.4.6-r0
+  status: outdated
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.4
   binname: lua5.4
   visiblename: lua5.4
   version: 5.4.6
@@ -157,19 +268,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.4
-  binname: lua5.4-libs
-  visiblename: lua5.4-libs
-  version: 5.4.6
-  origversion: 5.4.6-r0
-  status: outdated
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
 - repo: alpine_3_19
   subrepo: main
   srcname: lua5.4
@@ -430,59 +528,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.4
-  binname: lua5.4
-  visiblename: lua5.4
-  version: 5.4.8
-  origversion: 5.4.8-r0
-  status: outdated
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.4
-  binname: lua5.4-dbg
-  visiblename: lua5.4-dbg
-  version: 5.4.8
-  origversion: 5.4.8-r0
-  status: outdated
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.4
-  binname: lua5.4-dev
-  visiblename: lua5.4-dev
-  version: 5.4.8
-  origversion: 5.4.8-r0
-  status: outdated
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.4
-  binname: lua5.4-doc
-  visiblename: lua5.4-doc
-  version: 5.4.8
-  origversion: 5.4.8-r0
-  status: outdated
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_23
+- repo: alpine_3_24
   subrepo: main
   srcname: lua5.4
   binname: lua5.4-libs
@@ -495,20 +541,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.4
-  binname: lua5.4
-  visiblename: lua5.4
-  version: 5.4.9
-  origversion: 5.4.9-r0
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_24
+- repo: alpine_3_23
   subrepo: main
   srcname: lua5.4
   binname: lua5.4
@@ -521,7 +554,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: alpine_3_24
+- repo: alpine_3_23
   subrepo: main
   srcname: lua5.4
   binname: lua5.4-dbg
@@ -534,7 +567,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: alpine_3_24
+- repo: alpine_3_23
   subrepo: main
   srcname: lua5.4
   binname: lua5.4-dev
@@ -547,7 +580,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: alpine_3_24
+- repo: alpine_3_23
   subrepo: main
   srcname: lua5.4
   binname: lua5.4-doc
@@ -560,7 +593,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
-- repo: alpine_3_24
+- repo: alpine_3_23
   subrepo: main
   srcname: lua5.4
   binname: lua5.4-libs
@@ -582,6 +615,58 @@
   origversion: 5.5.0-r1
   status: outdated
   summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.4
+  binname: lua5.4
+  visiblename: lua5.4
+  version: 5.4.8
+  origversion: 5.4.8-r0
+  status: outdated
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.4
+  binname: lua5.4-dbg
+  visiblename: lua5.4-dbg
+  version: 5.4.8
+  origversion: 5.4.8-r0
+  status: outdated
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.4
+  binname: lua5.4-dev
+  visiblename: lua5.4-dev
+  version: 5.4.8
+  origversion: 5.4.8-r0
+  status: outdated
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.4
+  binname: lua5.4-doc
+  visiblename: lua5.4-doc
+  version: 5.4.8
+  origversion: 5.4.8-r0
+  status: outdated
+  summary: Powerful light-weight programming language (documentation)
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
@@ -634,6 +719,19 @@
   origversion: 5.5.0-r1
   status: outdated
   summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.4
+  binname: lua5.4
+  visiblename: lua5.4
+  version: 5.4.9
+  origversion: 5.4.9-r0
+  status: legacy
+  summary: Powerful light-weight programming language
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
@@ -975,6 +1073,24 @@
     - cem@carbslinux.org
   licenses:
     - MIT
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: lua50
+  binnames:
+    - lua50
+    - lua50-doc
+    - liblua50
+    - liblua50-dev
+    - liblualib50
+    - liblualib50-dev
+  visiblename: lua50
+  version: 5.0.3
+  origversion: 5.0.3-8.1
+  status: legacy
+  maintainers:
+    - gareuselesinge@debian.org
+  categories:
+    - interpreters
 - repo: centos_stream_10
   subrepo: BaseOS
   srcname: lua
@@ -1245,6 +1361,22 @@
     - sgolovan@debian.org
   categories:
     - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: lua5.4
+  binnames:
+    - lua5.4
+    - liblua5.4-dev
+    - liblua5.4-0
+  visiblename: lua5.4
+  version: 5.4.9
+  origversion: 5.4.9-2
+  status: legacy
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - sgolovan@debian.org
+  categories:
+    - misc
 - repo: debian_14
   subrepo: forky/main
   srcname: lua5.5
@@ -1307,56 +1439,6 @@
   maintainers:
     - pkg-lua-devel@lists.alioth.debian.org
     - sgolovan@debian.org
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: lua50
-  binnames:
-    - lua50
-    - lua50-doc
-    - liblua50
-    - liblua50-dev
-    - liblualib50
-    - liblualib50-dev
-  visiblename: lua50
-  version: 5.0.3
-  origversion: 5.0.3-8.1
-  status: legacy
-  maintainers:
-    - gareuselesinge@debian.org
-  categories:
-    - interpreters
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: lua5.4
-  binnames:
-    - lua5.4
-    - liblua5.4-dev
-    - liblua5.4-0
-  visiblename: lua5.4
-  version: 5.4.9
-  origversion: 5.4.9-2
-  status: legacy
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - sgolovan@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: lua5.5
-  binnames:
-    - lua5.5
-    - liblua5.5-dev
-    - liblua5.5-0
-  visiblename: lua5.5
-  version: 5.5.1
-  origversion: 5.5.1-2
-  status: newest
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - sgolovan@debian.org
-  categories:
-    - libs
 - repo: exherbo
   subrepo: arbor
   srcname: dev-lang/lua
@@ -1420,23 +1502,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: release
-  srcname: lua
-  binnames:
-    - lua
-    - lua-devel
-    - lua-libs
-    - lua-static
-  visiblename: lua
-  version: 5.4.6
-  origversion: 5.4.6-6.fc41
-  status: legacy
-  summary: Powerful light-weight programming language
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: updates
   srcname: lua
   binnames:
@@ -1448,6 +1513,23 @@
   version: 5.4.8
   origversion: 5.4.8-1.fc41
   status: outdated
+  summary: Powerful light-weight programming language
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: lua
+  binnames:
+    - lua
+    - lua-devel
+    - lua-libs
+    - lua-static
+  visiblename: lua
+  version: 5.4.6
+  origversion: 5.4.6-6.fc41
+  status: legacy
   summary: Powerful light-weight programming language
   licenses:
     - MIT
@@ -1504,6 +1586,22 @@
     - MIT
   categories:
     - Unspecified
+- repo: kali_rolling
+  subrepo: main
+  srcname: lua5.4
+  binnames:
+    - lua5.4
+    - liblua5.4-dev
+    - liblua5.4-0
+  visiblename: lua5.4
+  version: 5.4.9
+  origversion: 5.4.9-2
+  status: legacy
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - sgolovan@debian.org
+  categories:
+    - misc
 - repo: fedora_43
   subrepo: updates
   srcname: lua
@@ -1586,6 +1684,13 @@
     - andrew@tao11.riddles.org.uk
   categories:
     - lang
+- repo: homebrew
+  srcname: lua@5.4
+  visiblename: lua@5.4
+  version: 5.4.9
+  origversion: null
+  status: legacy
+  summary: Powerful, lightweight programming language
 - repo: freebsd
   srcname: lang/lua55
   binname: lua55
@@ -1652,36 +1757,6 @@
   status: legacy
   categories:
     - dev-lang
-- repo: homebrew
-  srcname: lua
-  visiblename: lua
-  version: 5.5.1
-  origversion: null
-  status: newest
-  summary: Powerful, lightweight programming language
-- repo: homebrew
-  srcname: lua@5.4
-  visiblename: lua@5.4
-  version: 5.4.9
-  origversion: null
-  status: legacy
-  summary: Powerful, lightweight programming language
-- repo: kali_rolling
-  subrepo: main
-  srcname: lua5.4
-  binnames:
-    - lua5.4
-    - liblua5.4-dev
-    - liblua5.4-0
-  visiblename: lua5.4
-  version: 5.4.9
-  origversion: 5.4.9-2
-  status: legacy
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - sgolovan@debian.org
-  categories:
-    - misc
 - repo: kali_rolling
   subrepo: main
   srcname: lua5.5
@@ -1720,22 +1795,6 @@
   status: outdated
   maintainers:
     - prathamin@proton.me
-- repo: raspbian_testing
-  subrepo: main
-  srcname: lua5.4
-  binnames:
-    - lua5.4
-    - liblua5.4-dev
-    - liblua5.4-0
-  visiblename: lua5.4
-  version: 5.4.9
-  origversion: 5.4.9-2
-  status: legacy
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - sgolovan@debian.org
-  categories:
-    - misc
 - repo: liguros_stable
   srcname: dev-lang/lua
   visiblename: dev-lang/lua
@@ -1840,34 +1899,23 @@
     - Development/Other
 - repo: manjaro_stable
   subrepo: extra
-  srcname: lua
-  binname: lua
-  visiblename: lua
-  version: 5.5.1
-  origversion: 5.5.1-1
-  status: newest
+  srcname: lua54
+  binname: lua54
+  visiblename: lua54
+  version: 5.4.9
+  origversion: 5.4.9-1
+  status: legacy
   summary: Powerful lightweight programming language designed for extending applications
   licenses:
     - MIT
 - repo: manjaro_stable
   subrepo: extra
-  srcname: lua54
-  binname: lua54
-  visiblename: lua54
-  version: 5.4.9
-  origversion: 5.4.9-1
-  status: legacy
-  summary: Powerful lightweight programming language designed for extending applications
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: lua54
-  binname: lua54
-  visiblename: lua54
-  version: 5.4.9
-  origversion: 5.4.9-1
-  status: legacy
+  srcname: lua
+  binname: lua
+  visiblename: lua
+  version: 5.5.1
+  origversion: 5.5.1-1
+  status: newest
   summary: Powerful lightweight programming language designed for extending applications
   licenses:
     - MIT
@@ -1882,7 +1930,7 @@
   summary: Powerful lightweight programming language designed for extending applications
   licenses:
     - MIT
-- repo: manjaro_unstable
+- repo: manjaro_testing
   subrepo: extra
   srcname: lua54
   binname: lua54
@@ -1893,27 +1941,6 @@
   summary: Powerful lightweight programming language designed for extending applications
   licenses:
     - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: lua
-  binname: lua
-  visiblename: lua
-  version: 5.5.1
-  origversion: 5.5.1-1
-  status: newest
-  summary: Powerful lightweight programming language designed for extending applications
-  licenses:
-    - MIT
-- repo: msys2_clang64
-  srcname: mingw-w64-lua
-  binname: mingw-w64-clang-x86_64-lua
-  visiblename: mingw-w64-clang-x86_64-lua
-  version: 5.5.1
-  origversion: 5.5.1-1
-  status: newest
-  summary: A powerful light-weight programming language designed for extending applications. (mingw-w64)
-  licenses:
-    - spdx:MIT
 - repo: msys2_clang64
   srcname: mingw-w64-lua54
   binname: mingw-w64-clang-x86_64-lua54
@@ -1924,14 +1951,14 @@
   summary: A powerful light-weight programming language designed for extending applications. Version 5.4.x (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: msys2_clangarm64
-  srcname: mingw-w64-lua54
-  binname: mingw-w64-clang-aarch64-lua54
-  visiblename: mingw-w64-clang-aarch64-lua54
-  version: 5.4.9
-  origversion: 5.4.9-1
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. Version 5.4.x (mingw-w64)
+- repo: msys2_clang64
+  srcname: mingw-w64-lua
+  binname: mingw-w64-clang-x86_64-lua
+  visiblename: mingw-w64-clang-x86_64-lua
+  version: 5.5.1
+  origversion: 5.5.1-1
+  status: newest
+  summary: A powerful light-weight programming language designed for extending applications. (mingw-w64)
   licenses:
     - spdx:MIT
 - repo: msys2_clangarm64
@@ -1942,6 +1969,16 @@
   origversion: 5.5.1-1
   status: newest
   summary: A powerful light-weight programming language designed for extending applications. (mingw-w64)
+  licenses:
+    - spdx:MIT
+- repo: msys2_clangarm64
+  srcname: mingw-w64-lua54
+  binname: mingw-w64-clang-aarch64-lua54
+  visiblename: mingw-w64-clang-aarch64-lua54
+  version: 5.4.9
+  origversion: 5.4.9-1
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. Version 5.4.x (mingw-w64)
   licenses:
     - spdx:MIT
 - repo: msys2_mingw
@@ -1966,24 +2003,6 @@
   summary: A powerful light-weight programming language designed for extending applications. Version 5.4.x (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: pardus_21
-  subrepo: main
-  srcname: lua50
-  binnames:
-    - lua50
-    - lua50-doc
-    - liblua50
-    - liblua50-dev
-    - liblualib50
-    - liblualib50-dev
-  visiblename: lua50
-  version: 5.0.3
-  origversion: 5.0.3-8.1
-  status: legacy
-  maintainers:
-    - gareuselesinge@debian.org
-  categories:
-    - interpreters
 - repo: msys2_msys2
   subrepo: x86_64
   srcname: lua
@@ -1996,16 +2015,6 @@
   licenses:
     - spdx:MIT
 - repo: msys2_ucrt64
-  srcname: mingw-w64-lua
-  binname: mingw-w64-ucrt-x86_64-lua
-  visiblename: mingw-w64-ucrt-x86_64-lua
-  version: 5.5.1
-  origversion: 5.5.1-1
-  status: newest
-  summary: A powerful light-weight programming language designed for extending applications. (mingw-w64)
-  licenses:
-    - spdx:MIT
-- repo: msys2_ucrt64
   srcname: mingw-w64-lua54
   binname: mingw-w64-ucrt-x86_64-lua54
   visiblename: mingw-w64-ucrt-x86_64-lua54
@@ -2013,6 +2022,16 @@
   origversion: 5.4.9-1
   status: legacy
   summary: A powerful light-weight programming language designed for extending applications. Version 5.4.x (mingw-w64)
+  licenses:
+    - spdx:MIT
+- repo: msys2_ucrt64
+  srcname: mingw-w64-lua
+  binname: mingw-w64-ucrt-x86_64-lua
+  visiblename: mingw-w64-ucrt-x86_64-lua
+  version: 5.5.1
+  origversion: 5.5.1-1
+  status: newest
+  summary: A powerful light-weight programming language designed for extending applications. (mingw-w64)
   licenses:
     - spdx:MIT
 - repo: nix_stable_24_05
@@ -2104,6 +2123,19 @@
   licenses:
     - MIT
 - repo: nix_unstable
+  srcname: nginxModules.lua
+  visiblename: lua
+  version: 0.10.31
+  origversion: null
+  status: legacy
+  summary: Embed the Power of Lua
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - BSD-2-Clause
+  categories:
+    - nginxModules
+- repo: nix_unstable
   srcname: lua5_4
   visiblename: lua
   version: 5.4.9
@@ -2147,19 +2179,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
-- repo: nix_unstable
-  srcname: nginxModules.lua
-  visiblename: lua
-  version: 0.10.31
-  origversion: null
-  status: legacy
-  summary: Embed the Power of Lua
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - BSD-2-Clause
-  categories:
-    - nginxModules
 - repo: openbsd
   srcname: lang/lua/5.4
   binname: lua
@@ -2235,22 +2254,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: raspbian_testing
-  subrepo: main
-  srcname: lua5.5
-  binnames:
-    - lua5.5
-    - liblua5.5-dev
-    - liblua5.5-0
-  visiblename: lua5.5
-  version: 5.5.1
-  origversion: 5.5.1-2
-  status: newest
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - sgolovan@debian.org
-  categories:
-    - libs
 - repo: openeuler_25_03
   srcname: lua
   binnames:
@@ -2268,18 +2271,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: npackd_stable
-  srcname: lua
-  binname: lua
-  visiblename: Lua
-  version: 5.1.4.46
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
 - repo: openindiana
   subrepo: hipster
   srcname: lua
@@ -2392,6 +2383,20 @@
   categories:
     - Applications/Development
 - repo: openmandriva_6_0
+  subrepo: unsupported/release
+  srcname: lua5.0
+  visiblename: lua5.0
+  version: 5.0.3
+  origversion: 5.0.3-11
+  status: legacy
+  summary: Powerful, light-weight programming language
+  maintainers:
+    - bero@lindev.ch
+  licenses:
+    - MIT
+  categories:
+    - Development/Other
+- repo: openmandriva_6_0
   subrepo: main/release
   srcname: lua
   binnames:
@@ -2410,7 +2415,7 @@
     - MIT
   categories:
     - Development/Other
-- repo: openmandriva_6_0
+- repo: openmandriva_rolling
   subrepo: unsupported/release
   srcname: lua5.0
   visiblename: lua5.0
@@ -2443,7 +2448,25 @@
     - MIT
   categories:
     - Development/Other
-- repo: openmandriva_rolling
+- repo: pardus_21
+  subrepo: main
+  srcname: lua50
+  binnames:
+    - lua50
+    - lua50-doc
+    - liblua50
+    - liblua50-dev
+    - liblualib50
+    - liblualib50-dev
+  visiblename: lua50
+  version: 5.0.3
+  origversion: 5.0.3-8.1
+  status: legacy
+  maintainers:
+    - gareuselesinge@debian.org
+  categories:
+    - interpreters
+- repo: openmandriva_cooker
   subrepo: unsupported/release
   srcname: lua5.0
   visiblename: lua5.0
@@ -2472,20 +2495,6 @@
   summary: Powerful, light-weight programming language
   maintainers:
     - angrypenguinpoland@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - Development/Other
-- repo: openmandriva_cooker
-  subrepo: unsupported/release
-  srcname: lua5.0
-  visiblename: lua5.0
-  version: 5.0.3
-  origversion: 5.0.3-11
-  status: legacy
-  summary: Powerful, light-weight programming language
-  maintainers:
-    - bero@lindev.ch
   licenses:
     - MIT
   categories:
@@ -2509,17 +2518,6 @@
     - MIT
   categories:
     - Development/Languages/Other
-- repo: parabola
-  subrepo: extra
-  srcname: lua54
-  binname: lua54
-  visiblename: lua54
-  version: 5.4.9
-  origversion: 5.4.9-1
-  status: legacy
-  summary: Powerful lightweight programming language designed for extending applications
-  licenses:
-    - MIT
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: lua55
@@ -2584,6 +2582,17 @@
   summary: Lightweight embeddable scripting language
   categories:
     - development/language
+- repo: parabola
+  subrepo: extra
+  srcname: lua54
+  binname: lua54
+  visiblename: lua54
+  version: 5.4.9
+  origversion: 5.4.9-1
+  status: legacy
+  summary: Powerful lightweight programming language designed for extending applications
+  licenses:
+    - MIT
 - repo: parabola
   subrepo: extra
   srcname: lua
@@ -2721,16 +2730,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - lang
-- repo: pclinuxos
-  srcname: lua5.1
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-3pclos2021
-  status: legacy
-  summary: Powerful, light-weight programming language
-  categories:
-    - Development/Other
-  vulnerable: true
 - repo: pkgsrc_2026_3
   srcname: lang/lua54
   binname: lua54
@@ -2825,13 +2824,6 @@
     - sgolovan@debian.org
   categories:
     - libs
-- repo: pld
-  srcname: lua51
-  visiblename: lua51
-  version: 5.1.5
-  origversion: 5.1.5-8
-  status: legacy
-  vulnerable: true
 - repo: raspbian_oldstable
   subrepo: main
   srcname: lua50
@@ -2968,6 +2960,15 @@
     - uglyside@yandex.ru
   licenses:
     - LGPL-2
+- repo: wikidata
+  srcname: Q207316
+  visiblename: Lua
+  version: 5.5.1
+  origversion: null
+  status: newest
+  summary: lightweight programming language
+  licenses:
+    - MIT License
 - repo: slackbuilds
   srcname: development/lua
   visiblename: development/lua
@@ -3234,22 +3235,6 @@
   categories:
     - misc
 - repo: ubuntu_26_04
-  subrepo: resolute/main
-  srcname: lua5.4
-  binnames:
-    - lua5.4
-    - liblua5.4-dev
-    - liblua5.4-0
-  visiblename: lua5.4
-  version: 5.4.8
-  origversion: 5.4.8-1build1
-  status: outdated
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - sgolovan@debian.org
-  categories:
-    - misc
-- repo: ubuntu_26_04
   subrepo: resolute-updates/universe
   srcname: lua5.5
   binnames:
@@ -3265,6 +3250,22 @@
     - sgolovan@debian.org
   categories:
     - universe/libs
+- repo: ubuntu_26_04
+  subrepo: resolute/main
+  srcname: lua5.4
+  binnames:
+    - lua5.4
+    - liblua5.4-dev
+    - liblua5.4-0
+  visiblename: lua5.4
+  version: 5.4.8
+  origversion: 5.4.8-1build1
+  status: outdated
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - sgolovan@debian.org
+  categories:
+    - misc
 - repo: ubuntu_26_04
   subrepo: resolute/universe
   srcname: lua5.5
@@ -3314,22 +3315,6 @@
   categories:
     - universe/misc
 - repo: ubuntu_27_04
-  subrepo: tenacious/main
-  srcname: lua5.5
-  binnames:
-    - lua5.5
-    - liblua5.5-dev
-    - liblua5.5-0
-  visiblename: lua5.5
-  version: 5.5.1
-  origversion: 5.5.1-2
-  status: newest
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - sgolovan@debian.org
-  categories:
-    - libs
-- repo: ubuntu_27_04
   subrepo: tenacious/universe
   srcname: lua5.4
   binnames:
@@ -3345,6 +3330,22 @@
     - sgolovan@debian.org
   categories:
     - universe/misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/main
+  srcname: lua5.5
+  binnames:
+    - lua5.5
+    - liblua5.5-dev
+    - liblua5.5-0
+  visiblename: lua5.5
+  version: 5.5.1
+  origversion: 5.5.1-2
+  status: newest
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - sgolovan@debian.org
+  categories:
+    - libs
 - repo: vcpkg
   srcname: lua
   visiblename: lua
@@ -3414,113 +3415,26 @@
   summary: Light-weight programming language designed for extending applications
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q207316
-  visiblename: Lua
-  version: 5.5.1
-  origversion: null
-  status: newest
-  summary: lightweight programming language
-  licenses:
-    - MIT License
-- repo: xrepo
+- repo: aix_osp
   srcname: lua
   visiblename: lua
-  version: 5.4.6
-  origversion: null
+  version: 5.2.4
+  origversion: 5.2.4-1
   status: legacy
-  summary: A powerful, efficient, lightweight, embeddable scripting language.
-- repo: xrepo
-  srcname: lua
-  visiblename: lua
-  version: 5.4.7
-  origversion: null
-  status: legacy
-  summary: A powerful, efficient, lightweight, embeddable scripting language.
-- repo: xrepo
-  srcname: lua
-  visiblename: lua
-  version: 5.4.8
-  origversion: null
-  status: outdated
-  summary: A powerful, efficient, lightweight, embeddable scripting language.
-- repo: xrepo
-  srcname: lua
-  visiblename: lua
-  version: 5.5.0
-  origversion: null
-  status: legacy
-  summary: A powerful, efficient, lightweight, embeddable scripting language.
-- repo: xrepo
-  srcname: lua
-  visiblename: lua
-  version: 5.5.1
-  origversion: null
-  status: newest
-  summary: A powerful, efficient, lightweight, embeddable scripting language.
-- repo: xrepo
-  srcname: lua
-  visiblename: lua
-  version: 5.4.2
-  origversion: null
-  status: legacy
-  summary: A powerful, efficient, lightweight, embeddable scripting language.
   vulnerable: true
-- repo: xrepo
+- repo: aix_osp
   srcname: lua
   visiblename: lua
-  version: 5.4.3
-  origversion: null
+  version: 5.3.0
+  origversion: 5.3.0-1
   status: legacy
-  summary: A powerful, efficient, lightweight, embeddable scripting language.
   vulnerable: true
-- repo: xrepo
+- repo: aix_osp
   srcname: lua
   visiblename: lua
-  version: 5.4.4
-  origversion: null
+  version: 5.3.1
+  origversion: 5.3.1-1
   status: legacy
-  summary: A powerful, efficient, lightweight, embeddable scripting language.
-  vulnerable: true
-- repo: amazon_1
-  subrepo: main
-  srcname: lua
-  visiblename: lua
-  version: 5.1.4
-  origversion: 5.1.4-4.1.9.amzn1
-  status: outdated
-  summary: Powerful light-weight programming language
-  licenses:
-    - MIT
-  categories:
-    - Development/Languages
-  vulnerable: true
-- repo: amazon_2
-  srcname: lua
-  visiblename: lua
-  version: 5.1.4
-  origversion: 5.1.4-15.amzn2.0.2
-  status: outdated
-  summary: Powerful light-weight programming language
-  licenses:
-    - MIT
-  categories:
-    - Development/Languages
-  vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
-  srcname: lua
-  visiblename: lua
-  version: 5.3.4
-  origversion: 5.3.4-12.el8
-  status: outdated
-  summary: Powerful light-weight programming language
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - MIT
-  categories:
-    - Development/Languages
   vulnerable: true
 - repo: aix_osp
   srcname: lua
@@ -3546,9 +3460,278 @@
 - repo: aix_osp
   srcname: lua
   visiblename: lua
+  version: 5.3.5
+  origversion: 5.3.5-1
+  status: outdated
+  vulnerable: true
+- repo: aix_osp
+  srcname: lua
+  visiblename: lua
   version: 5.4.0
   origversion: 5.4.0-1
   status: outdated
+  vulnerable: true
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: lua52
+  binname: lua52
+  visiblename: lua52
+  version: 5.2.4
+  origversion: 5.2.4-8
+  status: legacy
+  summary: Powerful lightweight programming language designed for extending applications
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: npackd_stable
+  srcname: lua
+  binname: lua
+  visiblename: Lua
+  version: 5.1.4.46
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: lua
+  binname: lua
+  visiblename: Lua
+  version: 5.1.4.50
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: lua
+  binname: lua
+  visiblename: Lua
+  version: 5.1.5.51
+  origversion: null
+  status: legacy
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: npackd_stable
+  srcname: lua
+  binname: lua
+  visiblename: Lua
+  version: 5.1.5.52
+  origversion: null
+  status: outdated
+  licenses:
+    - MIT
+  categories:
+    - Development
+  vulnerable: true
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: lua53
+  binname: lua53
+  visiblename: lua53
+  version: 5.3.6
+  origversion: 5.3.6-4
+  status: legacy
+  summary: Powerful lightweight programming language designed for extending applications
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: xrepo
+  srcname: lua
+  visiblename: lua
+  version: 5.1.1
+  origversion: null
+  status: legacy
+  summary: A powerful, efficient, lightweight, embeddable scripting language.
+  vulnerable: true
+- repo: xrepo
+  srcname: lua
+  visiblename: lua
+  version: 5.1.5
+  origversion: null
+  status: legacy
+  summary: A powerful, efficient, lightweight, embeddable scripting language.
+  vulnerable: true
+- repo: xrepo
+  srcname: lua
+  visiblename: lua
+  version: 5.2.3
+  origversion: null
+  status: legacy
+  summary: A powerful, efficient, lightweight, embeddable scripting language.
+  vulnerable: true
+- repo: xrepo
+  srcname: lua
+  visiblename: lua
+  version: 5.2.4
+  origversion: null
+  status: legacy
+  summary: A powerful, efficient, lightweight, embeddable scripting language.
+  vulnerable: true
+- repo: xrepo
+  srcname: lua
+  visiblename: lua
+  version: 5.3.6
+  origversion: null
+  status: legacy
+  summary: A powerful, efficient, lightweight, embeddable scripting language.
+  vulnerable: true
+- repo: xrepo
+  srcname: lua
+  visiblename: lua
+  version: 5.4.1
+  origversion: null
+  status: legacy
+  summary: A powerful, efficient, lightweight, embeddable scripting language.
+  vulnerable: true
+- repo: xrepo
+  srcname: lua
+  visiblename: lua
+  version: 5.4.2
+  origversion: null
+  status: legacy
+  summary: A powerful, efficient, lightweight, embeddable scripting language.
+  vulnerable: true
+- repo: xrepo
+  srcname: lua
+  visiblename: lua
+  version: 5.4.3
+  origversion: null
+  status: legacy
+  summary: A powerful, efficient, lightweight, embeddable scripting language.
+  vulnerable: true
+- repo: xrepo
+  srcname: lua
+  visiblename: lua
+  version: 5.4.4
+  origversion: null
+  status: legacy
+  summary: A powerful, efficient, lightweight, embeddable scripting language.
+  vulnerable: true
+- repo: cygwin
+  srcname: lua5.1
+  binname: lua5.1
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-3
+  status: legacy
+  summary: Lua programming language interpreter
+  maintainers:
+    - orphaned@cygwin
+  categories:
+    - Interpreters
+  vulnerable: true
+- repo: kali_rolling
+  subrepo: main
+  srcname: lua5.1
+  binnames:
+    - lua5.1-doc
+    - lua5.1
+    - liblua5.1-0-dev
+    - liblua5.1-0
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-13
+  status: legacy
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - bage@debian.org
+  categories:
+    - interpreters
+  vulnerable: true
+- repo: kali_rolling
+  subrepo: main
+  srcname: lua5.3
+  binnames:
+    - lua5.3
+    - liblua5.3-dev
+    - liblua5.3-0
+  visiblename: lua5.3
+  version: 5.3.6
+  origversion: 5.3.6-5
+  status: legacy
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - ondrej@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: alpine_3_17
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dbg
+  visiblename: lua5.3-dbg
+  version: 5.3.6
+  origversion: 5.3.6-r4
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: aix_osp
+  srcname: lua
+  visiblename: lua
+  version: 5.1.4
+  origversion: 5.1.4-3
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lua
+  visiblename: lua
+  version: 5.1.5
+  origversion: 5.1.5-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lua
+  visiblename: lua
+  version: 5.2.0
+  origversion: 5.2.0-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lua
+  visiblename: lua
+  version: 5.2.0
+  origversion: 5.2.0-2
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lua
+  visiblename: lua
+  version: 5.2.0
+  origversion: 5.2.0-3
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lua
+  visiblename: lua
+  version: 5.2.1
+  origversion: 5.2.1-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lua
+  visiblename: lua
+  version: 5.2.2
+  origversion: 5.2.2-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: lua
+  visiblename: lua
+  version: 5.2.3
+  origversion: 5.2.3-1
+  status: legacy
   vulnerable: true
 - repo: adelie_current
   subrepo: user
@@ -3563,18 +3746,6 @@
     - fallback-mnt-adelie@repology
   licenses:
     - MIT
-  vulnerable: true
-- repo: amazon_2
-  srcname: lua
-  visiblename: lua
-  version: 5.1.4
-  origversion: 5.1.4-15.amzn2
-  status: outdated
-  summary: Powerful light-weight programming language
-  licenses:
-    - MIT
-  categories:
-    - Development/Languages
   vulnerable: true
 - repo: adelie_current
   subrepo: user
@@ -3636,85 +3807,30 @@
   srcname: lua
   visiblename: lua
   version: 5.1.4
-  origversion: 5.1.4-2
+  origversion: 5.1.4-1
   status: legacy
   vulnerable: true
 - repo: aix_osp
   srcname: lua
   visiblename: lua
   version: 5.1.4
-  origversion: 5.1.4-3
+  origversion: 5.1.4-2
   status: legacy
   vulnerable: true
-- repo: aix_osp
+- repo: almalinux_8
+  subrepo: BaseOS
   srcname: lua
   visiblename: lua
-  version: 5.1.5
-  origversion: 5.1.5-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lua
-  visiblename: lua
-  version: 5.2.0
-  origversion: 5.2.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lua
-  visiblename: lua
-  version: 5.2.0
-  origversion: 5.2.0-2
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lua
-  visiblename: lua
-  version: 5.2.0
-  origversion: 5.2.0-3
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lua
-  visiblename: lua
-  version: 5.2.1
-  origversion: 5.2.1-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lua
-  visiblename: lua
-  version: 5.2.2
-  origversion: 5.2.2-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lua
-  visiblename: lua
-  version: 5.2.3
-  origversion: 5.2.3-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lua
-  visiblename: lua
-  version: 5.2.4
-  origversion: 5.2.4-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lua
-  visiblename: lua
-  version: 5.3.0
-  origversion: 5.3.0-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: lua
-  visiblename: lua
-  version: 5.3.1
-  origversion: 5.3.1-1
-  status: legacy
+  version: 5.3.4
+  origversion: 5.3.4-12.el8
+  status: outdated
+  summary: Powerful light-weight programming language
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - MIT
+  categories:
+    - Development/Languages
   vulnerable: true
 - repo: almalinux_9
   subrepo: BaseOS
@@ -3738,6 +3854,22 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: apertis_v2024
+  subrepo: v2024/target
+  srcname: lua5.3
+  binnames:
+    - lua5.3
+    - liblua5.3-dev
+    - liblua5.3-0
+    - liblua5.3-0-dbg
+  visiblename: lua5.3
+  version: 5.3.6
+  origversion: 5.3.6-2+apertis2
+  status: legacy
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - ondrej@debian.org
+  vulnerable: true
 - repo: alpine_3_17
   subrepo: main
   srcname: lua5.2
@@ -3801,20 +3933,6 @@
   visiblename: lua5.2-dbg
   version: 5.2.4
   origversion: 5.2.4-r10
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dbg
-  visiblename: lua5.3-dbg
-  version: 5.3.6
-  origversion: 5.3.6-r4
   status: legacy
   summary: Powerful light-weight programming language (debug symbols)
   maintainers:
@@ -3919,6 +4037,1958 @@
     - ncopa@alpinelinux.org
   licenses:
     - MIT
+  vulnerable: true
+- repo: alpine_3_17
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dbg
+  visiblename: lua5.1-dbg
+  version: 5.1.5
+  origversion: 5.1.5-r11
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_17
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-libs
+  visiblename: lua5.1-libs
+  version: 5.1.5
+  origversion: 5.1.5-r11
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-r12
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications.
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dbg
+  visiblename: lua5.1-dbg
+  version: 5.1.5
+  origversion: 5.1.5-r12
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dev
+  visiblename: lua5.1-dev
+  version: 5.1.5
+  origversion: 5.1.5-r12
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-doc
+  visiblename: lua5.1-doc
+  version: 5.1.5
+  origversion: 5.1.5-r12
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-libs
+  visiblename: lua5.1-libs
+  version: 5.1.5
+  origversion: 5.1.5-r12
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2
+  visiblename: lua5.2
+  version: 5.2.4
+  origversion: 5.2.4-r12
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dbg
+  visiblename: lua5.2-dbg
+  version: 5.2.4
+  origversion: 5.2.4-r12
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dev
+  visiblename: lua5.2-dev
+  version: 5.2.4
+  origversion: 5.2.4-r12
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-doc
+  visiblename: lua5.2-doc
+  version: 5.2.4
+  origversion: 5.2.4-r12
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-libs
+  visiblename: lua5.2-libs
+  version: 5.2.4
+  origversion: 5.2.4-r12
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3
+  visiblename: lua5.3
+  version: 5.3.6
+  origversion: 5.3.6-r5
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dbg
+  visiblename: lua5.3-dbg
+  version: 5.3.6
+  origversion: 5.3.6-r5
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dev
+  visiblename: lua5.3-dev
+  version: 5.3.6
+  origversion: 5.3.6-r5
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-doc
+  visiblename: lua5.3-doc
+  version: 5.3.6
+  origversion: 5.3.6-r5
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_18
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-libs
+  visiblename: lua5.3-libs
+  version: 5.3.6
+  origversion: 5.3.6-r5
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: apertis_v2025
+  subrepo: v2025/development
+  srcname: lua5.1
+  binnames:
+    - lua5.1-doc
+    - lua5.1
+    - liblua5.1-0-dev
+    - liblua5.1-0
+    - liblua5.1-0-dbg
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-9+apertis0
+  status: legacy
+  maintainers:
+    - packages@qa.debian.org
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications.
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: crux_38
+  subrepo: opt
+  srcname: lua53
+  visiblename: lua53
+  version: 5.3.6
+  origversion: null
+  status: legacy
+  summary: A programming language designed for extending applications
+  maintainers:
+    - tbier@posteo.de
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dbg
+  visiblename: lua5.1-dbg
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dev
+  visiblename: lua5.1-dev
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-doc
+  visiblename: lua5.1-doc
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-libs
+  visiblename: lua5.1-libs
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2
+  visiblename: lua5.2
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dbg
+  visiblename: lua5.2-dbg
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dev
+  visiblename: lua5.2-dev
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-doc
+  visiblename: lua5.2-doc
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-libs
+  visiblename: lua5.2-libs
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3
+  visiblename: lua5.3
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dbg
+  visiblename: lua5.3-dbg
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dev
+  visiblename: lua5.3-dev
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-doc
+  visiblename: lua5.3-doc
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-libs
+  visiblename: lua5.3-libs
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications.
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dbg
+  visiblename: lua5.1-dbg
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: cygwin
+  srcname: lua
+  binname: liblua-devel
+  visiblename: liblua-devel
+  version: 5.3.6
+  origversion: 5.3.6-4
+  status: legacy
+  summary: Lua programming language interpreter
+  maintainers:
+    - lemures.lemniscati@cygwin
+  categories:
+    - Interpreters
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dev
+  visiblename: lua5.1-dev
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-doc
+  visiblename: lua5.1-doc
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-libs
+  visiblename: lua5.1-libs
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2
+  visiblename: lua5.2
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dbg
+  visiblename: lua5.2-dbg
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dev
+  visiblename: lua5.2-dev
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-doc
+  visiblename: lua5.2-doc
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-libs
+  visiblename: lua5.2-libs
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3
+  visiblename: lua5.3
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dbg
+  visiblename: lua5.3-dbg
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dev
+  visiblename: lua5.3-dev
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-doc
+  visiblename: lua5.3-doc
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_20
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-libs
+  visiblename: lua5.3-libs
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications.
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dbg
+  visiblename: lua5.1-dbg
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dev
+  visiblename: lua5.1-dev
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: cygwin
+  srcname: lua
+  binname: liblua5.3
+  visiblename: liblua5.3
+  version: 5.3.6
+  origversion: 5.3.6-4
+  status: legacy
+  summary: Lua programming language interpreter
+  maintainers:
+    - lemures.lemniscati@cygwin
+  categories:
+    - Interpreters
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-libs
+  visiblename: lua5.3-libs
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-doc
+  visiblename: lua5.1-doc
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-libs
+  visiblename: lua5.1-libs
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2
+  visiblename: lua5.2
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dbg
+  visiblename: lua5.2-dbg
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dev
+  visiblename: lua5.2-dev
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-doc
+  visiblename: lua5.2-doc
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-libs
+  visiblename: lua5.2-libs
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3
+  visiblename: lua5.3
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dbg
+  visiblename: lua5.3-dbg
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dev
+  visiblename: lua5.3-dev
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-doc
+  visiblename: lua5.3-doc
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications.
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dbg
+  visiblename: lua5.1-dbg
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dev
+  visiblename: lua5.1-dev
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-doc
+  visiblename: lua5.1-doc
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: cygwin
+  srcname: lua
+  binname: liblua5.4
+  visiblename: liblua5.4
+  version: 5.3.6
+  origversion: 5.3.6-4
+  status: legacy
+  summary: Lua programming language interpreter
+  maintainers:
+    - lemures.lemniscati@cygwin
+  categories:
+    - Interpreters
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-libs
+  visiblename: lua5.1-libs
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2
+  visiblename: lua5.2
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dbg
+  visiblename: lua5.2-dbg
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dev
+  visiblename: lua5.2-dev
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-doc
+  visiblename: lua5.2-doc
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-libs
+  visiblename: lua5.2-libs
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3
+  visiblename: lua5.3
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dbg
+  visiblename: lua5.3-dbg
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dev
+  visiblename: lua5.3-dev
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-doc
+  visiblename: lua5.3-doc
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-libs
+  visiblename: lua5.3-libs
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications.
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dbg
+  visiblename: lua5.1-dbg
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dev
+  visiblename: lua5.1-dev
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-doc
+  visiblename: lua5.1-doc
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-libs
+  visiblename: lua5.1-libs
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2
+  visiblename: lua5.2
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dbg
+  visiblename: lua5.2-dbg
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dev
+  visiblename: lua5.2-dev
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-doc
+  visiblename: lua5.2-doc
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-libs
+  visiblename: lua5.2-libs
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3
+  visiblename: lua5.3
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dbg
+  visiblename: lua5.3-dbg
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dev
+  visiblename: lua5.3-dev
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-doc
+  visiblename: lua5.3-doc
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-libs
+  visiblename: lua5.3-libs
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications.
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dbg
+  visiblename: lua5.1-dbg
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dev
+  visiblename: lua5.1-dev
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-doc
+  visiblename: lua5.1-doc
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-libs
+  visiblename: lua5.1-libs
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2
+  visiblename: lua5.2
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dbg
+  visiblename: lua5.2-dbg
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dev
+  visiblename: lua5.2-dev
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-doc
+  visiblename: lua5.2-doc
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-libs
+  visiblename: lua5.2-libs
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3
+  visiblename: lua5.3
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dbg
+  visiblename: lua5.3-dbg
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dev
+  visiblename: lua5.3-dev
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-doc
+  visiblename: lua5.3-doc
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-libs
+  visiblename: lua5.3-libs
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications.
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dbg
+  visiblename: lua5.1-dbg
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-dev
+  visiblename: lua5.1-dev
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-doc
+  visiblename: lua5.1-doc
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: cygwin
+  srcname: lua
+  binname: lua
+  visiblename: lua
+  version: 5.3.6
+  origversion: 5.3.6-4
+  status: legacy
+  summary: Lua programming language interpreter
+  maintainers:
+    - lemures.lemniscati@cygwin
+  categories:
+    - Interpreters
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.1
+  binname: lua5.1-libs
+  visiblename: lua5.1-libs
+  version: 5.1.5
+  origversion: 5.1.5-r13
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2
+  visiblename: lua5.2
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dbg
+  visiblename: lua5.2-dbg
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: lua5.3
+  binnames:
+    - lua5.3
+    - liblua5.3-dev
+    - liblua5.3-0
+    - liblua5.3-0-dbg
+  visiblename: lua5.3
+  version: 5.3.3
+  origversion: 5.3.3-1.1+deb11u1
+  status: outdated
+  maintainers:
+    - gareuselesinge@debian.org
+    - ondrej@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-dev
+  visiblename: lua5.2-dev
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-doc
+  visiblename: lua5.2-doc
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.2
+  binname: lua5.2-libs
+  visiblename: lua5.2-libs
+  version: 5.2.4
+  origversion: 5.2.4-r13
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3
+  visiblename: lua5.3
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dbg
+  visiblename: lua5.3-dbg
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-dev
+  visiblename: lua5.3-dev
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-doc
+  visiblename: lua5.3-doc
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Powerful light-weight programming language (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: main
+  srcname: lua5.3
+  binname: lua5.3-libs
+  visiblename: lua5.3-libs
+  version: 5.3.6
+  origversion: 5.3.6-r6
+  status: legacy
+  summary: Lua dynamic library runtime
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: alt_p11
+  srcname: lua5.1
+  binnames:
+    - liblua5.1
+    - liblua5.1-compat-devel
+    - liblua5.1-debuginfo
+    - liblua5.1-devel
+    - liblua5.1-devel-static
+    - liblua5.1-preinstall
+    - lua5.1
+    - lua5.1-debuginfo
+    - lua5.1-doc
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-alt21
+  status: legacy
+  summary: Embeddable programming language
+  maintainers:
+    - vseleznv@altlinux.org
+  licenses:
+    - MIT
+  categories:
+    - Development/Other
+  vulnerable: true
+- repo: alt_p11
+  srcname: lua5.3
+  binnames:
+    - liblua5.3
+    - liblua5.3-debuginfo
+    - liblua5.3-devel
+    - liblua5.3-devel-static
+    - lua5.3
+    - lua5.3-debuginfo
+    - lua5.3-doc
+  visiblename: lua5.3
+  version: 5.3.6
+  origversion: 5.3.6-alt3
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - vseleznv@altlinux.org
+  licenses:
+    - MIT
+  categories:
+    - Development/Other
+  vulnerable: true
+- repo: altsisyphus
+  srcname: lua5.1
+  binnames:
+    - liblua5.1
+    - liblua5.1-compat-devel
+    - liblua5.1-debuginfo
+    - liblua5.1-devel
+    - liblua5.1-devel-static
+    - liblua5.1-preinstall
+    - lua5.1
+    - lua5.1-debuginfo
+    - lua5.1-doc
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-alt21
+  status: legacy
+  summary: Embeddable programming language
+  maintainers:
+    - vseleznv@altlinux.org
+  licenses:
+    - MIT
+  categories:
+    - Development/Other
+  vulnerable: true
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: lua5.4
+  binnames:
+    - lua5.4
+    - liblua5.4-dev
+    - liblua5.4-0
+    - liblua5.4-0-dbg
+  visiblename: lua5.4
+  version: 5.4.2
+  origversion: 5.4.2-2
+  status: outdated
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - sgolovan@debian.org
+  categories:
+    - misc
+  vulnerable: true
+- repo: altsisyphus
+  srcname: lua5.3
+  binnames:
+    - liblua5.3
+    - liblua5.3-debuginfo
+    - liblua5.3-devel
+    - liblua5.3-devel-static
+    - lua5.3
+    - lua5.3-debuginfo
+    - lua5.3-doc
+  visiblename: lua5.3
+  version: 5.3.6
+  origversion: 5.3.6-alt3
+  status: legacy
+  summary: Powerful light-weight programming language
+  maintainers:
+    - vseleznv@altlinux.org
+  licenses:
+    - MIT
+  categories:
+    - Development/Other
+  vulnerable: true
+- repo: amazon_1
+  subrepo: main
+  srcname: lua
+  visiblename: lua
+  version: 5.1.4
+  origversion: 5.1.4-4.1.9.amzn1
+  status: outdated
+  summary: Powerful light-weight programming language
+  licenses:
+    - MIT
+  categories:
+    - Development/Languages
+  vulnerable: true
+- repo: amazon_2
+  srcname: lua
+  visiblename: lua
+  version: 5.1.4
+  origversion: 5.1.4-15.amzn2.0.2
+  status: outdated
+  summary: Powerful light-weight programming language
+  licenses:
+    - MIT
+  categories:
+    - Development/Languages
+  vulnerable: true
+- repo: amazon_2
+  srcname: lua
+  visiblename: lua
+  version: 5.1.4
+  origversion: 5.1.4-15.amzn2
+  status: outdated
+  summary: Powerful light-weight programming language
+  licenses:
+    - MIT
+  categories:
+    - Development/Languages
   vulnerable: true
 - repo: amazon_2
   srcname: lua53
@@ -3932,916 +6002,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: alpine_3_17
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dbg
-  visiblename: lua5.1-dbg
-  version: 5.1.5
-  origversion: 5.1.5-r11
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_17
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-libs
-  visiblename: lua5.1-libs
-  version: 5.1.5
-  origversion: 5.1.5-r11
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-r12
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications.
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dbg
-  visiblename: lua5.1-dbg
-  version: 5.1.5
-  origversion: 5.1.5-r12
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dev
-  visiblename: lua5.1-dev
-  version: 5.1.5
-  origversion: 5.1.5-r12
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-doc
-  visiblename: lua5.1-doc
-  version: 5.1.5
-  origversion: 5.1.5-r12
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-libs
-  visiblename: lua5.1-libs
-  version: 5.1.5
-  origversion: 5.1.5-r12
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2
-  visiblename: lua5.2
-  version: 5.2.4
-  origversion: 5.2.4-r12
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dbg
-  visiblename: lua5.2-dbg
-  version: 5.2.4
-  origversion: 5.2.4-r12
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dev
-  visiblename: lua5.2-dev
-  version: 5.2.4
-  origversion: 5.2.4-r12
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-doc
-  visiblename: lua5.2-doc
-  version: 5.2.4
-  origversion: 5.2.4-r12
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-libs
-  visiblename: lua5.2-libs
-  version: 5.2.4
-  origversion: 5.2.4-r12
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3
-  visiblename: lua5.3
-  version: 5.3.6
-  origversion: 5.3.6-r5
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dbg
-  visiblename: lua5.3-dbg
-  version: 5.3.6
-  origversion: 5.3.6-r5
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dev
-  visiblename: lua5.3-dev
-  version: 5.3.6
-  origversion: 5.3.6-r5
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-doc
-  visiblename: lua5.3-doc
-  version: 5.3.6
-  origversion: 5.3.6-r5
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_18
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-libs
-  visiblename: lua5.3-libs
-  version: 5.3.6
-  origversion: 5.3.6-r5
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications.
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dbg
-  visiblename: lua5.1-dbg
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dev
-  visiblename: lua5.1-dev
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-doc
-  visiblename: lua5.1-doc
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-libs
-  visiblename: lua5.1-libs
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2
-  visiblename: lua5.2
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dbg
-  visiblename: lua5.2-dbg
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dev
-  visiblename: lua5.2-dev
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-doc
-  visiblename: lua5.2-doc
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-libs
-  visiblename: lua5.2-libs
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3
-  visiblename: lua5.3
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dbg
-  visiblename: lua5.3-dbg
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dev
-  visiblename: lua5.3-dev
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-doc
-  visiblename: lua5.3-doc
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-libs
-  visiblename: lua5.3-libs
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications.
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dbg
-  visiblename: lua5.1-dbg
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dev
-  visiblename: lua5.1-dev
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-doc
-  visiblename: lua5.1-doc
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-libs
-  visiblename: lua5.1-libs
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2
-  visiblename: lua5.2
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dbg
-  visiblename: lua5.2-dbg
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dev
-  visiblename: lua5.2-dev
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-doc
-  visiblename: lua5.2-doc
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-libs
-  visiblename: lua5.2-libs
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3
-  visiblename: lua5.3
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dbg
-  visiblename: lua5.3-dbg
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dev
-  visiblename: lua5.3-dev
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-doc
-  visiblename: lua5.3-doc
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-libs
-  visiblename: lua5.3-libs
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications.
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dbg
-  visiblename: lua5.1-dbg
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dev
-  visiblename: lua5.1-dev
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-doc
-  visiblename: lua5.1-doc
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-libs
-  visiblename: lua5.1-libs
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2
-  visiblename: lua5.2
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dbg
-  visiblename: lua5.2-dbg
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dev
-  visiblename: lua5.2-dev
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-doc
-  visiblename: lua5.2-doc
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-libs
-  visiblename: lua5.2-libs
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3
-  visiblename: lua5.3
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dbg
-  visiblename: lua5.3-dbg
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dev
-  visiblename: lua5.3-dev
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-doc
-  visiblename: lua5.3-doc
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-libs
-  visiblename: lua5.3-libs
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications.
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dbg
-  visiblename: lua5.1-dbg
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dev
-  visiblename: lua5.1-dev
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
 - repo: amazon_2
   srcname: lua53
   visiblename: lua53
@@ -4853,941 +6013,6 @@
     - MIT
   categories:
     - Unspecified
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-doc
-  visiblename: lua5.1-doc
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-libs
-  visiblename: lua5.1-libs
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2
-  visiblename: lua5.2
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dbg
-  visiblename: lua5.2-dbg
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dev
-  visiblename: lua5.2-dev
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-doc
-  visiblename: lua5.2-doc
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-libs
-  visiblename: lua5.2-libs
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3
-  visiblename: lua5.3
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dbg
-  visiblename: lua5.3-dbg
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dev
-  visiblename: lua5.3-dev
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-doc
-  visiblename: lua5.3-doc
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-libs
-  visiblename: lua5.3-libs
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications.
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dbg
-  visiblename: lua5.1-dbg
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dev
-  visiblename: lua5.1-dev
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-doc
-  visiblename: lua5.1-doc
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-libs
-  visiblename: lua5.1-libs
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2
-  visiblename: lua5.2
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dbg
-  visiblename: lua5.2-dbg
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dev
-  visiblename: lua5.2-dev
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-doc
-  visiblename: lua5.2-doc
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: aur
-  srcname: mingw-w64-lua51
-  binname: mingw-w64-lua51
-  visiblename: mingw-w64-lua51
-  version: 5.1.5
-  origversion: 5.1.5-2
-  status: legacy
-  summary: LUA 5.1
-  maintainers:
-    - edub4rt@aur
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-libs
-  visiblename: lua5.2-libs
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3
-  visiblename: lua5.3
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dbg
-  visiblename: lua5.3-dbg
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dev
-  visiblename: lua5.3-dev
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: centos_stream_8
-  subrepo: BaseOS
-  srcname: lua
-  visiblename: lua
-  version: 5.3.4
-  origversion: 5.3.4-12.el8
-  status: outdated
-  summary: Powerful light-weight programming language
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - MIT
-  categories:
-    - Development/Languages
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-doc
-  visiblename: lua5.3-doc
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-libs
-  visiblename: lua5.3-libs
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications.
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dbg
-  visiblename: lua5.1-dbg
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dev
-  visiblename: lua5.1-dev
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-doc
-  visiblename: lua5.1-doc
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-libs
-  visiblename: lua5.1-libs
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2
-  visiblename: lua5.2
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dbg
-  visiblename: lua5.2-dbg
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dev
-  visiblename: lua5.2-dev
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-doc
-  visiblename: lua5.2-doc
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-libs
-  visiblename: lua5.2-libs
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3
-  visiblename: lua5.3
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dbg
-  visiblename: lua5.3-dbg
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dev
-  visiblename: lua5.3-dev
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-doc
-  visiblename: lua5.3-doc
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-libs
-  visiblename: lua5.3-libs
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications.
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dbg
-  visiblename: lua5.1-dbg
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-dev
-  visiblename: lua5.1-dev
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-doc
-  visiblename: lua5.1-doc
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.1
-  binname: lua5.1-libs
-  visiblename: lua5.1-libs
-  version: 5.1.5
-  origversion: 5.1.5-r13
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2
-  visiblename: lua5.2
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dbg
-  visiblename: lua5.2-dbg
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-dev
-  visiblename: lua5.2-dev
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-doc
-  visiblename: lua5.2-doc
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.2
-  binname: lua5.2-libs
-  visiblename: lua5.2-libs
-  version: 5.2.4
-  origversion: 5.2.4-r13
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3
-  visiblename: lua5.3
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dbg
-  visiblename: lua5.3-dbg
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-dev
-  visiblename: lua5.3-dev
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-doc
-  visiblename: lua5.3-doc
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Powerful light-weight programming language (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: main
-  srcname: lua5.3
-  binname: lua5.3-libs
-  visiblename: lua5.3-libs
-  version: 5.3.6
-  origversion: 5.3.6-r6
-  status: legacy
-  summary: Lua dynamic library runtime
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: alt_p11
-  srcname: lua5.1
-  binnames:
-    - liblua5.1
-    - liblua5.1-compat-devel
-    - liblua5.1-debuginfo
-    - liblua5.1-devel
-    - liblua5.1-devel-static
-    - liblua5.1-preinstall
-    - lua5.1
-    - lua5.1-debuginfo
-    - lua5.1-doc
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-alt21
-  status: legacy
-  summary: Embeddable programming language
-  maintainers:
-    - vseleznv@altlinux.org
-  licenses:
-    - MIT
-  categories:
-    - Development/Other
-  vulnerable: true
-- repo: apertis_v2023
-  subrepo: v2023/target
-  srcname: lua5.2
-  binnames:
-    - lua5.2-doc
-    - lua5.2
-    - liblua5.2-dev
-    - liblua5.2-0
-    - liblua5.2-0-dbg
-  visiblename: lua5.2
-  version: 5.2.4
-  origversion: 5.2.4-1.1+apertis2
-  status: legacy
-  maintainers:
-    - gareuselesinge@debian.org
-    - jbelmonte@debian.org
-  vulnerable: true
-- repo: alt_p11
-  srcname: lua5.3
-  binnames:
-    - liblua5.3
-    - liblua5.3-debuginfo
-    - liblua5.3-devel
-    - liblua5.3-devel-static
-    - lua5.3
-    - lua5.3-debuginfo
-    - lua5.3-doc
-  visiblename: lua5.3
-  version: 5.3.6
-  origversion: 5.3.6-alt3
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - vseleznv@altlinux.org
-  licenses:
-    - MIT
-  categories:
-    - Development/Other
-  vulnerable: true
-- repo: altsisyphus
-  srcname: lua5.1
-  binnames:
-    - liblua5.1
-    - liblua5.1-compat-devel
-    - liblua5.1-debuginfo
-    - liblua5.1-devel
-    - liblua5.1-devel-static
-    - liblua5.1-preinstall
-    - lua5.1
-    - lua5.1-debuginfo
-    - lua5.1-doc
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-alt21
-  status: legacy
-  summary: Embeddable programming language
-  maintainers:
-    - vseleznv@altlinux.org
-  licenses:
-    - MIT
-  categories:
-    - Development/Other
-  vulnerable: true
-- repo: altsisyphus
-  srcname: lua5.3
-  binnames:
-    - liblua5.3
-    - liblua5.3-debuginfo
-    - liblua5.3-devel
-    - liblua5.3-devel-static
-    - lua5.3
-    - lua5.3-debuginfo
-    - lua5.3-doc
-  visiblename: lua5.3
-  version: 5.3.6
-  origversion: 5.3.6-alt3
-  status: legacy
-  summary: Powerful light-weight programming language
-  maintainers:
-    - vseleznv@altlinux.org
-  licenses:
-    - MIT
-  categories:
-    - Development/Other
   vulnerable: true
 - repo: aosc
   srcname: lang-lua/lua-5.1
@@ -5850,6 +6075,23 @@
   vulnerable: true
 - repo: apertis_v2023
   subrepo: v2023/target
+  srcname: lua5.2
+  binnames:
+    - lua5.2-doc
+    - lua5.2
+    - liblua5.2-dev
+    - liblua5.2-0
+    - liblua5.2-0-dbg
+  visiblename: lua5.2
+  version: 5.2.4
+  origversion: 5.2.4-1.1+apertis2
+  status: legacy
+  maintainers:
+    - gareuselesinge@debian.org
+    - jbelmonte@debian.org
+  vulnerable: true
+- repo: apertis_v2023
+  subrepo: v2023/target
   srcname: lua5.3
   binnames:
     - lua5.3
@@ -5879,6 +6121,19 @@
   status: legacy
   maintainers:
     - packages@qa.debian.org
+  vulnerable: true
+- repo: cygwin
+  srcname: lua
+  binname: lua
+  visiblename: lua
+  version: 5.4.4
+  origversion: 5.4.4-1
+  status: outdated
+  summary: Lua programming language interpreter
+  maintainers:
+    - lemures.lemniscati@cygwin
+  categories:
+    - Interpreters
   vulnerable: true
 - repo: apertis_v2024
   subrepo: v2024/development
@@ -5912,38 +6167,6 @@
     - pkg-lua-devel@lists.alioth.debian.org
     - jbelmonte@debian.org
     - vseva@debian.org
-  vulnerable: true
-- repo: apertis_v2024
-  subrepo: v2024/target
-  srcname: lua5.3
-  binnames:
-    - lua5.3
-    - liblua5.3-dev
-    - liblua5.3-0
-    - liblua5.3-0-dbg
-  visiblename: lua5.3
-  version: 5.3.6
-  origversion: 5.3.6-2+apertis2
-  status: legacy
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - ondrej@debian.org
-  vulnerable: true
-- repo: apertis_v2025
-  subrepo: v2025/development
-  srcname: lua5.1
-  binnames:
-    - lua5.1-doc
-    - lua5.1
-    - liblua5.1-0-dev
-    - liblua5.1-0
-    - liblua5.1-0-dbg
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-9+apertis0
-  status: legacy
-  maintainers:
-    - packages@qa.debian.org
   vulnerable: true
 - repo: apertis_v2025
   subrepo: v2025/development
@@ -6094,6 +6317,18 @@
   vulnerable: true
 - repo: arch
   subrepo: extra
+  srcname: lua53
+  binname: lua53
+  visiblename: lua53
+  version: 5.3.6
+  origversion: 5.3.6-4
+  status: legacy
+  summary: Powerful lightweight programming language designed for extending applications
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: arch
+  subrepo: extra
   srcname: lua52
   binname: lua52
   visiblename: lua52
@@ -6116,24 +6351,18 @@
   licenses:
     - MIT
   vulnerable: true
-- repo: arch
-  subrepo: extra
-  srcname: lua53
-  binname: lua53
-  visiblename: lua53
-  version: 5.3.6
-  origversion: 5.3.6-4
+- repo: aur
+  srcname: mingw-w64-lua51
+  binname: mingw-w64-lua51
+  visiblename: mingw-w64-lua51
+  version: 5.1.5
+  origversion: 5.1.5-2
   status: legacy
-  summary: Powerful lightweight programming language designed for extending applications
+  summary: LUA 5.1
+  maintainers:
+    - edub4rt@aur
   licenses:
     - MIT
-  vulnerable: true
-- repo: pld
-  srcname: lua52
-  visiblename: lua52
-  version: 5.2.4
-  origversion: 5.2.4-5
-  status: legacy
   vulnerable: true
 - repo: aur
   srcname: mingw-w64-lua513
@@ -6162,11 +6391,11 @@
   vulnerable: true
 - repo: artix
   subrepo: world
-  srcname: lua53
-  binname: lua53
-  visiblename: lua53
-  version: 5.3.6
-  origversion: 5.3.6-4
+  srcname: lua51
+  binname: lua51
+  visiblename: lua51
+  version: 5.1.5
+  origversion: 5.1.5-13
   status: legacy
   summary: Powerful lightweight programming language designed for extending applications
   licenses:
@@ -6174,11 +6403,11 @@
   vulnerable: true
 - repo: artix
   subrepo: world
-  srcname: lua51
-  binname: lua51
-  visiblename: lua51
-  version: 5.1.5
-  origversion: 5.1.5-13
+  srcname: lua53
+  binname: lua53
+  visiblename: lua53
+  version: 5.3.6
+  origversion: 5.3.6-4
   status: legacy
   summary: Powerful lightweight programming language designed for extending applications
   licenses:
@@ -6226,6 +6455,34 @@
     - MIT
   categories:
     - Development/Languages
+  vulnerable: true
+- repo: centos_stream_8
+  subrepo: BaseOS
+  srcname: lua
+  visiblename: lua
+  version: 5.3.4
+  origversion: 5.3.4-12.el8
+  status: outdated
+  summary: Powerful light-weight programming language
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - MIT
+  categories:
+    - Development/Languages
+  vulnerable: true
+- repo: cygwin
+  srcname: lua
+  binname: lua-debuginfo
+  visiblename: lua-debuginfo
+  version: 5.4.4
+  origversion: 5.4.4-1
+  status: outdated
+  summary: Lua programming language interpreter
+  maintainers:
+    - lemures.lemniscati@cygwin
+  categories:
+    - Debug
   vulnerable: true
 - repo: centos_stream_9
   subrepo: BaseOS
@@ -6363,6 +6620,37 @@
   licenses:
     - MIT
   vulnerable: true
+- repo: cygwin
+  srcname: lua
+  binname: lua-debuginfo
+  visiblename: lua-debuginfo
+  version: 5.3.6
+  origversion: 5.3.6-4
+  status: legacy
+  summary: Lua programming language interpreter
+  maintainers:
+    - lemures.lemniscati@cygwin
+  categories:
+    - Debug
+  vulnerable: true
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: lua5.1
+  binnames:
+    - lua5.1-doc
+    - lua5.1
+    - liblua5.1-0-dev
+    - liblua5.1-0
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-13
+  status: legacy
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - bage@debian.org
+  categories:
+    - interpreters
+  vulnerable: true
 - repo: chimera
   subrepo: main
   srcname: lua5.1
@@ -6398,6 +6686,25 @@
   origversion: null
   status: legacy
   summary: LuaBinaries is a distribution of the Lua libraries and executables
+  vulnerable: true
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: lua5.2
+  binnames:
+    - lua5.2-doc
+    - lua5.2
+    - liblua5.2-dev
+    - liblua5.2-0
+  visiblename: lua5.2
+  version: 5.2.4
+  origversion: 5.2.4-4.1
+  status: legacy
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - jbelmonte@debian.org
+    - vseva@debian.org
+  categories:
+    - interpreters
   vulnerable: true
 - repo: chocolatey
   binname: lua53
@@ -6476,81 +6783,22 @@
   maintainers:
     - tbier@posteo.de
   vulnerable: true
-- repo: crux_38
-  subrepo: opt
-  srcname: lua53
-  visiblename: lua53
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: lua5.3
+  binnames:
+    - lua5.3
+    - liblua5.3-dev
+    - liblua5.3-0
+  visiblename: lua5.3
   version: 5.3.6
-  origversion: null
+  origversion: 5.3.6-5
   status: legacy
-  summary: A programming language designed for extending applications
   maintainers:
-    - tbier@posteo.de
-  vulnerable: true
-- repo: cygwin
-  srcname: lua
-  binname: liblua-devel
-  visiblename: liblua-devel
-  version: 5.3.6
-  origversion: 5.3.6-4
-  status: legacy
-  summary: Lua programming language interpreter
-  maintainers:
-    - lemures.lemniscati@cygwin
+    - pkg-lua-devel@lists.alioth.debian.org
+    - ondrej@debian.org
   categories:
-    - Interpreters
-  vulnerable: true
-- repo: cygwin
-  srcname: lua
-  binname: liblua5.3
-  visiblename: liblua5.3
-  version: 5.3.6
-  origversion: 5.3.6-4
-  status: legacy
-  summary: Lua programming language interpreter
-  maintainers:
-    - lemures.lemniscati@cygwin
-  categories:
-    - Interpreters
-  vulnerable: true
-- repo: cygwin
-  srcname: lua
-  binname: liblua5.4
-  visiblename: liblua5.4
-  version: 5.3.6
-  origversion: 5.3.6-4
-  status: legacy
-  summary: Lua programming language interpreter
-  maintainers:
-    - lemures.lemniscati@cygwin
-  categories:
-    - Interpreters
-  vulnerable: true
-- repo: cygwin
-  srcname: lua
-  binname: lua
-  visiblename: lua
-  version: 5.3.6
-  origversion: 5.3.6-4
-  status: legacy
-  summary: Lua programming language interpreter
-  maintainers:
-    - lemures.lemniscati@cygwin
-  categories:
-    - Interpreters
-  vulnerable: true
-- repo: cygwin
-  srcname: lua
-  binname: lua-debuginfo
-  visiblename: lua-debuginfo
-  version: 5.3.6
-  origversion: 5.3.6-4
-  status: legacy
-  summary: Lua programming language interpreter
-  maintainers:
-    - lemures.lemniscati@cygwin
-  categories:
-    - Debug
+    - misc
   vulnerable: true
 - repo: cygwin
   srcname: lua
@@ -6588,45 +6836,6 @@
   summary: Lua programming language interpreter
   maintainers:
     - lemures.lemniscati@cygwin
-  categories:
-    - Interpreters
-  vulnerable: true
-- repo: cygwin
-  srcname: lua
-  binname: lua
-  visiblename: lua
-  version: 5.4.4
-  origversion: 5.4.4-1
-  status: outdated
-  summary: Lua programming language interpreter
-  maintainers:
-    - lemures.lemniscati@cygwin
-  categories:
-    - Interpreters
-  vulnerable: true
-- repo: cygwin
-  srcname: lua
-  binname: lua-debuginfo
-  visiblename: lua-debuginfo
-  version: 5.4.4
-  origversion: 5.4.4-1
-  status: outdated
-  summary: Lua programming language interpreter
-  maintainers:
-    - lemures.lemniscati@cygwin
-  categories:
-    - Debug
-  vulnerable: true
-- repo: cygwin
-  srcname: lua5.1
-  binname: lua5.1
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-3
-  status: legacy
-  summary: Lua programming language interpreter
-  maintainers:
-    - orphaned@cygwin
   categories:
     - Interpreters
   vulnerable: true
@@ -6681,18 +6890,6 @@
     - orphaned@cygwin
   categories:
     - Devel
-  vulnerable: true
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: lua53
-  binname: lua53
-  visiblename: lua53
-  version: 5.3.6
-  origversion: 5.3.6-4
-  status: legacy
-  summary: Powerful lightweight programming language designed for extending applications
-  licenses:
-    - MIT
   vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
@@ -6913,26 +7110,6 @@
     - bage@debian.org
   categories:
     - interpreters
-  vulnerable: true
-- repo: eurolinux_9
-  subrepo: baseos
-  srcname: lua
-  binnames:
-    - lua
-    - lua-devel
-    - lua-libs
-    - lua-static
-    - lua-debuginfo
-    - lua-debugsource
-  visiblename: lua
-  version: 5.4.2
-  origversion: 5.4.2-4.el9_0.3
-  status: legacy
-  summary: Powerful light-weight programming language
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: debian_14
   subrepo: forky/main
@@ -7192,96 +7369,6 @@
   categories:
     - interpreters
   vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: lua5.3
-  binnames:
-    - lua5.3
-    - liblua5.3-dev
-    - liblua5.3-0
-    - liblua5.3-0-dbg
-  visiblename: lua5.3
-  version: 5.3.3
-  origversion: 5.3.3-1.1+deb11u1
-  status: outdated
-  maintainers:
-    - gareuselesinge@debian.org
-    - ondrej@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: lua5.4
-  binnames:
-    - lua5.4
-    - liblua5.4-dev
-    - liblua5.4-0
-    - liblua5.4-0-dbg
-  visiblename: lua5.4
-  version: 5.4.2
-  origversion: 5.4.2-2
-  status: outdated
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - sgolovan@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: lua5.1
-  binnames:
-    - lua5.1-doc
-    - lua5.1
-    - liblua5.1-0-dev
-    - liblua5.1-0
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-13
-  status: legacy
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - bage@debian.org
-  categories:
-    - interpreters
-  vulnerable: true
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: lua5.2
-  binnames:
-    - lua5.2-doc
-    - lua5.2
-    - liblua5.2-dev
-    - liblua5.2-0
-  visiblename: lua5.2
-  version: 5.2.4
-  origversion: 5.2.4-4.1
-  status: legacy
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - jbelmonte@debian.org
-    - vseva@debian.org
-  categories:
-    - interpreters
-  vulnerable: true
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: lua5.3
-  binnames:
-    - lua5.3
-    - liblua5.3-dev
-    - liblua5.3-0
-  visiblename: lua5.3
-  version: 5.3.6
-  origversion: 5.3.6-5
-  status: legacy
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - ondrej@debian.org
-  categories:
-    - misc
-  vulnerable: true
 - repo: epel_8
   srcname: compat-lua
   visiblename: compat-lua
@@ -7400,6 +7487,26 @@
     - lua-debuginfo
     - lua-debugsource
   visiblename: lua
+  version: 5.4.2
+  origversion: 5.4.2-4.el9_0.3
+  status: legacy
+  summary: Powerful light-weight programming language
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: lua
+  binnames:
+    - lua
+    - lua-devel
+    - lua-libs
+    - lua-static
+    - lua-debuginfo
+    - lua-debugsource
+  visiblename: lua
   version: 5.4.4
   origversion: 5.4.4-2.el9_1
   status: outdated
@@ -7487,6 +7594,25 @@
     - fallback-mnt-exherbo@repology
   categories:
     - dev-lang
+  vulnerable: true
+- repo: kali_rolling
+  subrepo: main
+  srcname: lua5.2
+  binnames:
+    - lua5.2-doc
+    - lua5.2
+    - liblua5.2-dev
+    - liblua5.2-0
+  visiblename: lua5.2
+  version: 5.2.4
+  origversion: 5.2.4-4.1
+  status: legacy
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - jbelmonte@debian.org
+    - vseva@debian.org
+  categories:
+    - interpreters
   vulnerable: true
 - repo: fedora_39
   subrepo: release
@@ -7611,13 +7737,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: pld
-  srcname: lua53
-  visiblename: lua53
-  version: 5.3.6
-  origversion: 5.3.6-1
-  status: legacy
-  vulnerable: true
 - repo: fedora_rawhide
   subrepo: development
   srcname: compat-lua
@@ -7706,29 +7825,29 @@
   srcname: lua
   binname: lua
   visiblename: lua
+  version: 5.2.4
+  origversion: null
+  status: legacy
+  summary: Embeddable scripting language
+  vulnerable: true
+- repo: gnuguix
+  srcname: lua
+  binname: lua
+  visiblename: lua
+  version: 5.1.5
+  origversion: null
+  status: legacy
+  summary: Embeddable scripting language
+  vulnerable: true
+- repo: gnuguix
+  srcname: lua
+  binname: lua
+  visiblename: lua
   version: 5.3.5
   origversion: null
   status: outdated
   summary: Embeddable scripting language
   vulnerable: true
-- repo: gnuguix
-  srcname: lua
-  binname: lua
-  visiblename: lua
-  version: 5.1.5
-  origversion: null
-  status: legacy
-  summary: Embeddable scripting language
-  vulnerable: true
-- repo: gnuguix
-  srcname: lua
-  binname: lua
-  visiblename: lua
-  version: 5.2.4
-  origversion: null
-  status: legacy
-  summary: Embeddable scripting language
-  vulnerable: true
 - repo: haikuports_master
   srcname: dev-lang/lua
   visiblename: dev-lang/lua
@@ -7737,50 +7856,6 @@
   status: legacy
   categories:
     - dev-lang
-  vulnerable: true
-- repo: haikuports_master
-  srcname: dev-lang/lua
-  visiblename: dev-lang/lua
-  version: 5.1.5
-  origversion: null
-  status: legacy
-  categories:
-    - dev-lang
-  vulnerable: true
-- repo: haikuports_master
-  srcname: dev-lang/lua
-  visiblename: dev-lang/lua
-  version: 5.3.6
-  origversion: null
-  status: legacy
-  categories:
-    - dev-lang
-  vulnerable: true
-- repo: liguros_stable
-  srcname: dev-lang/lua
-  visiblename: dev-lang/lua
-  version: 5.1.5
-  origversion: 5.1.5-r200
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications
-  maintainers:
-    - robbat2@gentoo.org
-  licenses:
-    - MIT
-  categories:
-    - dev-lang
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: lua5_3_compat
-  visiblename: lua
-  version: 5.3.6
-  origversion: null
-  status: legacy
-  summary: Powerful, fast, lightweight, embeddable scripting language
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
   vulnerable: true
 - repo: ibmi
   srcname: lua
@@ -7794,59 +7869,49 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: kali_rolling
-  subrepo: main
-  srcname: lua5.1
-  binnames:
-    - lua5.1-doc
-    - lua5.1
-    - liblua5.1-0-dev
-    - liblua5.1-0
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-12
-  status: legacy
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - bage@debian.org
-  categories:
-    - interpreters
-  vulnerable: true
-- repo: kali_rolling
-  subrepo: main
-  srcname: lua5.2
-  binnames:
-    - lua5.2-doc
-    - lua5.2
-    - liblua5.2-dev
-    - liblua5.2-0
-  visiblename: lua5.2
-  version: 5.2.4
-  origversion: 5.2.4-4
-  status: legacy
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - jbelmonte@debian.org
-    - vseva@debian.org
-  categories:
-    - interpreters
-  vulnerable: true
-- repo: kali_rolling
-  subrepo: main
-  srcname: lua5.3
-  binnames:
-    - lua5.3
-    - liblua5.3-dev
-    - liblua5.3-0
-  visiblename: lua5.3
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: lua53
+  binname: lua53
+  visiblename: lua53
   version: 5.3.6
-  origversion: 5.3.6-5
+  origversion: 5.3.6-4
   status: legacy
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - ondrej@debian.org
+  summary: Powerful lightweight programming language designed for extending applications
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: haikuports_master
+  srcname: dev-lang/lua
+  visiblename: dev-lang/lua
+  version: 5.1.5
+  origversion: null
+  status: legacy
   categories:
-    - misc
+    - dev-lang
+  vulnerable: true
+- repo: haikuports_master
+  srcname: dev-lang/lua
+  visiblename: dev-lang/lua
+  version: 5.3.6
+  origversion: null
+  status: legacy
+  categories:
+    - dev-lang
+  vulnerable: true
+- repo: liguros_stable
+  srcname: dev-lang/lua
+  visiblename: dev-lang/lua
+  version: 5.1.5
+  origversion: 5.1.5-r200
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications
+  maintainers:
+    - robbat2@gentoo.org
+  licenses:
+    - MIT
+  categories:
+    - dev-lang
   vulnerable: true
 - repo: liguros_stable
   srcname: dev-lang/lua
@@ -7861,18 +7926,6 @@
     - MIT
   categories:
     - dev-lang
-  vulnerable: true
-- repo: nix_stable_25_11
-  srcname: lua
-  visiblename: lua
-  version: 5.2.4
-  origversion: null
-  status: legacy
-  summary: Powerful, fast, lightweight, embeddable scripting language
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
   vulnerable: true
 - repo: liguros_develop
   srcname: dev-lang/lua
@@ -7901,6 +7954,18 @@
     - MIT
   categories:
     - dev-lang
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: lua
+  visiblename: lua
+  version: 5.2.4
+  origversion: null
+  status: legacy
+  summary: Powerful, fast, lightweight, embeddable scripting language
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
   vulnerable: true
 - repo: macports
   srcname: lang/lua
@@ -7917,14 +7982,6 @@
     - MIT
   categories:
     - lang
-  vulnerable: true
-- repo: xrepo
-  srcname: lua
-  visiblename: lua
-  version: 5.2.4
-  origversion: null
-  status: legacy
-  summary: A powerful, efficient, lightweight, embeddable scripting language.
   vulnerable: true
 - repo: macports
   srcname: lang/lua
@@ -7941,6 +7998,30 @@
     - MIT
   categories:
     - lang
+  vulnerable: true
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: lua52
+  binname: lua52
+  visiblename: lua52
+  version: 5.2.4
+  origversion: 5.2.4-8
+  status: legacy
+  summary: Powerful lightweight programming language designed for extending applications
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: lua51
+  binname: lua51
+  visiblename: lua51
+  version: 5.1.5
+  origversion: 5.1.5-13
+  status: legacy
+  summary: Powerful lightweight programming language designed for extending applications
+  licenses:
+    - MIT
   vulnerable: true
 - repo: macports
   srcname: lang/lua
@@ -8012,6 +8093,18 @@
   vulnerable: true
 - repo: manjaro_stable
   subrepo: extra
+  srcname: lua52
+  binname: lua52
+  visiblename: lua52
+  version: 5.2.4
+  origversion: 5.2.4-8
+  status: legacy
+  summary: Powerful lightweight programming language designed for extending applications
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: manjaro_stable
+  subrepo: extra
   srcname: lua53
   binname: lua53
   visiblename: lua53
@@ -8034,30 +8127,6 @@
   licenses:
     - MIT
   vulnerable: true
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: lua52
-  binname: lua52
-  visiblename: lua52
-  version: 5.2.4
-  origversion: 5.2.4-8
-  status: legacy
-  summary: Powerful lightweight programming language designed for extending applications
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: lua52
-  binname: lua52
-  visiblename: lua52
-  version: 5.2.4
-  origversion: 5.2.4-8
-  status: legacy
-  summary: Powerful lightweight programming language designed for extending applications
-  licenses:
-    - MIT
-  vulnerable: true
 - repo: manjaro_testing
   subrepo: extra
   srcname: lua51
@@ -8067,53 +8136,6 @@
   origversion: 5.1.5-13
   status: legacy
   summary: Powerful lightweight programming language designed for extending applications
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: lua53
-  binname: lua53
-  visiblename: lua53
-  version: 5.3.6
-  origversion: 5.3.6-4
-  status: legacy
-  summary: Powerful lightweight programming language designed for extending applications
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: lua51
-  binname: lua51
-  visiblename: lua51
-  version: 5.1.5
-  origversion: 5.1.5-13
-  status: legacy
-  summary: Powerful lightweight programming language designed for extending applications
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: lua52
-  binname: lua52
-  visiblename: lua52
-  version: 5.2.4
-  origversion: 5.2.4-8
-  status: legacy
-  summary: Powerful lightweight programming language designed for extending applications
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: msys2_clang64
-  srcname: mingw-w64-lua51
-  binname: mingw-w64-clang-x86_64-lua51
-  visiblename: mingw-w64-clang-x86_64-lua51
-  version: 5.1.5
-  origversion: 5.1.5-6
-  status: legacy
-  summary: A powerful light-weight programming language designed for extending applications. Version 5.1.x (mingw-w64)
   licenses:
     - MIT
   vulnerable: true
@@ -8125,6 +8147,17 @@
   origversion: 5.3.6-6
   status: legacy
   summary: A powerful light-weight programming language designed for extending applications. Version 5.3.x (mingw-w64)
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: msys2_clang64
+  srcname: mingw-w64-lua51
+  binname: mingw-w64-clang-x86_64-lua51
+  visiblename: mingw-w64-clang-x86_64-lua51
+  version: 5.1.5
+  origversion: 5.1.5-6
+  status: legacy
+  summary: A powerful light-weight programming language designed for extending applications. Version 5.1.x (mingw-w64)
   licenses:
     - MIT
   vulnerable: true
@@ -8161,6 +8194,24 @@
   summary: A powerful light-weight programming language designed for extending applications. Version 5.3.x (mingw-w64)
   licenses:
     - MIT
+  vulnerable: true
+- repo: pardus_21
+  subrepo: main
+  srcname: lua5.4
+  binnames:
+    - lua5.4
+    - liblua5.4-dev
+    - liblua5.4-0
+    - liblua5.4-0-dbg
+  visiblename: lua5.4
+  version: 5.4.2
+  origversion: 5.4.2-2
+  status: outdated
+  maintainers:
+    - pkg-lua-devel@lists.alioth.debian.org
+    - sgolovan@debian.org
+  categories:
+    - misc
   vulnerable: true
 - repo: msys2_mingw
   subrepo: x86_64
@@ -8257,6 +8308,18 @@
     - MIT
   vulnerable: true
 - repo: nix_stable_25_05
+  srcname: lua5_3_compat
+  visiblename: lua
+  version: 5.3.6
+  origversion: null
+  status: legacy
+  summary: Powerful, fast, lightweight, embeddable scripting language
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: nix_stable_25_11
   srcname: lua5_3_compat
   visiblename: lua
   version: 5.3.6
@@ -8411,42 +8474,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
-  vulnerable: true
-- repo: npackd_stable
-  srcname: lua
-  binname: lua
-  visiblename: Lua
-  version: 5.1.4.50
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: lua
-  binname: lua
-  visiblename: Lua
-  version: 5.1.5.51
-  origversion: null
-  status: legacy
-  licenses:
-    - MIT
-  categories:
-    - Development
-  vulnerable: true
-- repo: npackd_stable
-  srcname: lua
-  binname: lua
-  visiblename: Lua
-  version: 5.1.5.52
-  origversion: null
-  status: outdated
-  licenses:
-    - MIT
-  categories:
-    - Development
   vulnerable: true
 - repo: openbsd
   srcname: lang/lua/5.1
@@ -8768,6 +8795,28 @@
     - Applications/Development
   vulnerable: true
 - repo: openmandriva_6_0
+  subrepo: unsupported/release
+  srcname: lua5.1
+  binnames:
+    - lua5.1
+    - lib64lua5.1
+    - lib64lua5.1-devel
+    - lib64lua5.1-static-devel
+    - lua5.1-debuginfo
+    - lua5.1-debugsource
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-10
+  status: legacy
+  summary: Powerful, light-weight programming language
+  maintainers:
+    - bero@lindev.ch
+  licenses:
+    - MIT
+  categories:
+    - Development/Other
+  vulnerable: true
+- repo: openmandriva_6_0
   subrepo: main/release
   srcname: lua5.2
   binnames:
@@ -8811,7 +8860,7 @@
   categories:
     - Development/Other
   vulnerable: true
-- repo: openmandriva_6_0
+- repo: openmandriva_rolling
   subrepo: unsupported/release
   srcname: lua5.1
   binnames:
@@ -8855,6 +8904,19 @@
   categories:
     - Development/Other
   vulnerable: true
+- repo: openwrt_23_05_x86_64
+  subrepo: base
+  srcname: feeds/base/package/utils/lua5.3
+  binname: lua5.3
+  visiblename: lua5.3
+  version: 5.3.5
+  origversion: 5.3.5-5
+  status: outdated
+  maintainers:
+    - jo@mein.io
+  categories:
+    - lang
+  vulnerable: true
 - repo: openmandriva_rolling
   subrepo: main/release
   srcname: lua5.3
@@ -8877,7 +8939,7 @@
   categories:
     - Development/Other
   vulnerable: true
-- repo: openmandriva_rolling
+- repo: openmandriva_cooker
   subrepo: unsupported/release
   srcname: lua5.1
   binnames:
@@ -8938,28 +9000,6 @@
   summary: Powerful, light-weight programming language (old version)
   maintainers:
     - bero+massbuild@lindev.ch
-  licenses:
-    - MIT
-  categories:
-    - Development/Other
-  vulnerable: true
-- repo: openmandriva_cooker
-  subrepo: unsupported/release
-  srcname: lua5.1
-  binnames:
-    - lua5.1
-    - lib64lua5.1
-    - lib64lua5.1-devel
-    - lib64lua5.1-static-devel
-    - lua5.1-debuginfo
-    - lua5.1-debugsource
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-10
-  status: legacy
-  summary: Powerful, light-weight programming language
-  maintainers:
-    - bero@lindev.ch
   licenses:
     - MIT
   categories:
@@ -9150,19 +9190,6 @@
 - repo: openwrt_23_05_x86_64
   subrepo: base
   srcname: feeds/base/package/utils/lua5.3
-  binname: lua5.3
-  visiblename: lua5.3
-  version: 5.3.5
-  origversion: 5.3.5-5
-  status: outdated
-  maintainers:
-    - jo@mein.io
-  categories:
-    - lang
-  vulnerable: true
-- repo: openwrt_23_05_x86_64
-  subrepo: base
-  srcname: feeds/base/package/utils/lua5.3
   binname: luac5.3
   visiblename: luac5.3
   version: 5.3.5
@@ -9199,19 +9226,6 @@
   categories:
     - lang
   vulnerable: true
-- repo: openwrt_24_10_x86_64
-  subrepo: base
-  srcname: feeds/base/package/utils/lua
-  binname: lua
-  visiblename: lua
-  version: 5.1.5
-  origversion: 5.1.5-r11
-  status: legacy
-  maintainers:
-    - jo@mein.io
-  categories:
-    - lang
-  vulnerable: true
 - repo: parrot
   subrepo: parrot/main
   srcname: lua5.1
@@ -9229,6 +9243,19 @@
     - bage@debian.org
   categories:
     - interpreters
+  vulnerable: true
+- repo: openwrt_24_10_x86_64
+  subrepo: base
+  srcname: feeds/base/package/utils/lua
+  binname: lua
+  visiblename: lua
+  version: 5.1.5
+  origversion: 5.1.5-r11
+  status: legacy
+  maintainers:
+    - jo@mein.io
+  categories:
+    - lang
   vulnerable: true
 - repo: openwrt_24_10_x86_64
   subrepo: base
@@ -9294,18 +9321,6 @@
   vulnerable: true
 - repo: parabola
   subrepo: extra
-  srcname: lua53
-  binname: lua53
-  visiblename: lua53
-  version: 5.3.6
-  origversion: 5.3.6-4
-  status: legacy
-  summary: Powerful lightweight programming language designed for extending applications
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: parabola
-  subrepo: extra
   srcname: lua51
   binname: lua51
   visiblename: lua51
@@ -9323,6 +9338,18 @@
   visiblename: lua52
   version: 5.2.4
   origversion: 5.2.4-8
+  status: legacy
+  summary: Powerful lightweight programming language designed for extending applications
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: parabola
+  subrepo: extra
+  srcname: lua53
+  binname: lua53
+  visiblename: lua53
+  version: 5.3.6
+  origversion: 5.3.6-4
   status: legacy
   summary: Powerful lightweight programming language designed for extending applications
   licenses:
@@ -9381,24 +9408,6 @@
   maintainers:
     - gareuselesinge@debian.org
     - ondrej@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: pardus_21
-  subrepo: main
-  srcname: lua5.4
-  binnames:
-    - lua5.4
-    - liblua5.4-dev
-    - liblua5.4-0
-    - liblua5.4-0-dbg
-  visiblename: lua5.4
-  version: 5.4.2
-  origversion: 5.4.2-2
-  status: outdated
-  maintainers:
-    - pkg-lua-devel@lists.alioth.debian.org
-    - sgolovan@debian.org
   categories:
     - misc
   vulnerable: true
@@ -9493,6 +9502,16 @@
     - ondrej@debian.org
   categories:
     - misc
+  vulnerable: true
+- repo: pclinuxos
+  srcname: lua5.1
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-3pclos2021
+  status: legacy
+  summary: Powerful, light-weight programming language
+  categories:
+    - Development/Other
   vulnerable: true
 - repo: pclinuxos
   srcname: lua5.2
@@ -9660,6 +9679,27 @@
     - pkgsrc-users@netbsd.org
   categories:
     - lang
+  vulnerable: true
+- repo: pld
+  srcname: lua51
+  visiblename: lua51
+  version: 5.1.5
+  origversion: 5.1.5-8
+  status: legacy
+  vulnerable: true
+- repo: pld
+  srcname: lua52
+  visiblename: lua52
+  version: 5.2.4
+  origversion: 5.2.4-5
+  status: legacy
+  vulnerable: true
+- repo: pld
+  srcname: lua53
+  visiblename: lua53
+  version: 5.3.6
+  origversion: 5.3.6-1
+  status: legacy
   vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
@@ -10047,26 +10087,6 @@
     - Unspecified
   vulnerable: true
 - repo: rosa_2019_1
-  subrepo: contrib/release
-  srcname: lua5.1
-  binnames:
-    - lua5.1
-    - lib64lua5.1
-    - lib64lua5.1-devel
-    - lib64lua5.1-devel-static
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-1
-  status: legacy
-  summary: Powerful, light-weight programming language
-  maintainers:
-    - alexander@mezon.ru
-  licenses:
-    - MIT
-  categories:
-    - Development/Other
-  vulnerable: true
-- repo: rosa_2019_1
   subrepo: main/release
   srcname: lua
   binnames:
@@ -10100,6 +10120,26 @@
   version: 5.4.4
   origversion: 5.4.4-4
   status: outdated
+  summary: Powerful, light-weight programming language
+  maintainers:
+    - alexander@mezon.ru
+  licenses:
+    - MIT
+  categories:
+    - Development/Other
+  vulnerable: true
+- repo: rosa_2019_1
+  subrepo: contrib/release
+  srcname: lua5.1
+  binnames:
+    - lua5.1
+    - lib64lua5.1
+    - lib64lua5.1-devel
+    - lib64lua5.1-devel-static
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-1
+  status: legacy
   summary: Powerful, light-weight programming language
   maintainers:
     - alexander@mezon.ru
@@ -10309,25 +10349,6 @@
     - Development/Languages
   vulnerable: true
 - repo: ubuntu_14_04
-  subrepo: trusty-updates/main
-  srcname: lua5.1
-  binnames:
-    - lua5.1-doc
-    - lua5.1
-    - liblua5.1-0-dev
-    - liblua5.1-0
-    - liblua5.1-0-dbg
-  visiblename: lua5.1
-  version: 5.1.5
-  origversion: 5.1.5-5ubuntu0.1
-  status: legacy
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - gareuselesinge@debian.org
-  categories:
-    - interpreters
-  vulnerable: true
-- repo: ubuntu_14_04
   subrepo: trusty/main
   srcname: lua5.1
   binnames:
@@ -10364,6 +10385,42 @@
     - jbelmonte@debian.org
   categories:
     - interpreters
+  vulnerable: true
+- repo: ubuntu_14_04
+  subrepo: trusty-updates/main
+  srcname: lua5.1
+  binnames:
+    - lua5.1-doc
+    - lua5.1
+    - liblua5.1-0-dev
+    - liblua5.1-0
+    - liblua5.1-0-dbg
+  visiblename: lua5.1
+  version: 5.1.5
+  origversion: 5.1.5-5ubuntu0.1
+  status: legacy
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - gareuselesinge@debian.org
+  categories:
+    - interpreters
+  vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial-updates/main
+  srcname: lua5.3
+  binnames:
+    - lua5.3
+    - liblua5.3-dev
+    - liblua5.3-0
+    - liblua5.3-0-dbg
+  visiblename: lua5.3
+  version: 5.3.1
+  origversion: 5.3.1-1ubuntu2.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - misc
   vulnerable: true
 - repo: ubuntu_16_04
   subrepo: xenial/main
@@ -10403,14 +10460,6 @@
   categories:
     - interpreters
   vulnerable: true
-- repo: xrepo
-  srcname: lua
-  visiblename: lua
-  version: 5.3.6
-  origversion: null
-  status: legacy
-  summary: A powerful, efficient, lightweight, embeddable scripting language.
-  vulnerable: true
 - repo: ubuntu_16_04
   subrepo: xenial/main
   srcname: lua5.3
@@ -10425,60 +10474,6 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - misc
-  vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial-updates/main
-  srcname: lua5.3
-  binnames:
-    - lua5.3
-    - liblua5.3-dev
-    - liblua5.3-0
-    - liblua5.3-0-dbg
-  visiblename: lua5.3
-  version: 5.3.1
-  origversion: 5.3.1-1ubuntu2.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - misc
-  vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic/main
-  srcname: lua5.2
-  binnames:
-    - lua5.2-doc
-    - lua5.2
-    - liblua5.2-dev
-    - liblua5.2-0
-    - liblua5.2-0-dbg
-  visiblename: lua5.2
-  version: 5.2.4
-  origversion: 5.2.4-1.1build1
-  status: legacy
-  maintainers:
-    - gareuselesinge@debian.org
-    - jbelmonte@debian.org
-  categories:
-    - interpreters
-  vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic/main
-  srcname: lua5.3
-  binnames:
-    - lua5.3
-    - liblua5.3-dev
-    - liblua5.3-0
-    - liblua5.3-0-dbg
-  visiblename: lua5.3
-  version: 5.3.3
-  origversion: 5.3.3-1
-  status: outdated
-  maintainers:
-    - gareuselesinge@debian.org
-    - ondrej@debian.org
   categories:
     - misc
   vulnerable: true
@@ -10518,6 +10513,43 @@
     - gareuselesinge@debian.org
   categories:
     - universe/interpreters
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic/main
+  srcname: lua5.2
+  binnames:
+    - lua5.2-doc
+    - lua5.2
+    - liblua5.2-dev
+    - liblua5.2-0
+    - liblua5.2-0-dbg
+  visiblename: lua5.2
+  version: 5.2.4
+  origversion: 5.2.4-1.1build1
+  status: legacy
+  maintainers:
+    - gareuselesinge@debian.org
+    - jbelmonte@debian.org
+  categories:
+    - interpreters
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic/main
+  srcname: lua5.3
+  binnames:
+    - lua5.3
+    - liblua5.3-dev
+    - liblua5.3-0
+    - liblua5.3-0-dbg
+  visiblename: lua5.3
+  version: 5.3.3
+  origversion: 5.3.3-1
+  status: outdated
+  maintainers:
+    - gareuselesinge@debian.org
+    - ondrej@debian.org
+  categories:
+    - misc
   vulnerable: true
 - repo: ubuntu_20_04
   subrepo: focal/universe
@@ -10569,24 +10601,6 @@
   version: 5.3.3
   origversion: 5.3.3-1.1ubuntu2
   status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - ondrej@debian.org
-  categories:
-    - misc
-  vulnerable: true
-- repo: ubuntu_22_04
-  subrepo: jammy/main
-  srcname: lua5.3
-  binnames:
-    - lua5.3
-    - liblua5.3-dev
-    - liblua5.3-0
-    - liblua5.3-0-dbg
-  visiblename: lua5.3
-  version: 5.3.6
-  origversion: 5.3.6-1build1
-  status: legacy
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
     - ondrej@debian.org
@@ -10648,6 +10662,24 @@
     - sgolovan@debian.org
   categories:
     - universe/misc
+  vulnerable: true
+- repo: ubuntu_22_04
+  subrepo: jammy/main
+  srcname: lua5.3
+  binnames:
+    - lua5.3
+    - liblua5.3-dev
+    - liblua5.3-0
+    - liblua5.3-0-dbg
+  visiblename: lua5.3
+  version: 5.3.6
+  origversion: 5.3.6-1build1
+  status: legacy
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - ondrej@debian.org
+  categories:
+    - misc
   vulnerable: true
 - repo: ubuntu_24_04
   subrepo: noble/universe
@@ -10776,14 +10808,6 @@
     - bage@debian.org
   categories:
     - universe/interpreters
-  vulnerable: true
-- repo: xrepo
-  srcname: lua
-  visiblename: lua
-  version: 5.4.1
-  origversion: null
-  status: legacy
-  summary: A powerful, efficient, lightweight, embeddable scripting language.
   vulnerable: true
 - repo: ubuntu_25_10
   subrepo: questing/universe
@@ -11096,28 +11120,4 @@
     - daniel@octaforge.org
   licenses:
     - MIT
-  vulnerable: true
-- repo: xrepo
-  srcname: lua
-  visiblename: lua
-  version: 5.1.1
-  origversion: null
-  status: legacy
-  summary: A powerful, efficient, lightweight, embeddable scripting language.
-  vulnerable: true
-- repo: xrepo
-  srcname: lua
-  visiblename: lua
-  version: 5.1.5
-  origversion: null
-  status: legacy
-  summary: A powerful, efficient, lightweight, embeddable scripting language.
-  vulnerable: true
-- repo: xrepo
-  srcname: lua
-  visiblename: lua
-  version: 5.2.3
-  origversion: null
-  status: legacy
-  summary: A powerful, efficient, lightweight, embeddable scripting language.
   vulnerable: true
