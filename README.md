@@ -30,7 +30,7 @@ Overall score: **4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Token-Permissions** (-1/10) — No tokens found
 - **Dangerous-Workflow** (-1/10) — no workflows found
 - **Packaging** (-1/10) — packaging workflow not detected
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,489 · **Forks**: 2,034 · **Open issues**: 0 · **Contributors**: 6
+- **Stars**: 10,492 · **Forks**: 2,032 · **Open issues**: 0 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -57,16 +57,16 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 8 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 15 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 20 |
-| last180d | 2026-06-03 | 1 | 0 | 0 | 0 | 0 | 28 |
-| 360d | 2025-12-05 | 2 | 0 | 0 | 0 | 0 | 64 |
-| last720d | 2024-12-10 | 3 | 0 | 0 | 0 | 0 | 207 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 8 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 15 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 20 |
+| last180d | 2026-06-04 | 1 | 0 | 0 | 0 | 0 | 28 |
+| 360d | 2025-12-06 | 2 | 0 | 0 | 0 | 0 | 64 |
+| last720d | 2024-12-11 | 3 | 0 | 0 | 0 | 0 | 207 |
 
 ## Distribution status
 
-Reported by **793** distros on [repology.org](https://repology.org/project/lua). **56** are ✅ on the latest upstream release, **222** are ⚠️ on an older version.
+Reported by **771** distros on [repology.org](https://repology.org/project/lua). **56** are ✅ on the latest upstream release, **216** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -75,10 +75,10 @@ Reported by **793** distros on [repology.org](https://repology.org/project/lua).
 | Debian 13 | `5.4.7` | ⚠️ outdated |
 | Ubuntu 26.04 LTS | `5.5.0` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `5.4.6` | ⚠️ outdated |
-| Arch | `5.5.1` | ✅ latest |
+| Arch | `5.4.9` | 🪦 legacy |
 | Homebrew | `5.5.1` | ✅ latest |
 | Fedora rawhide | `5.5.1` | ✅ latest |
-| Nix unstable | `0.10.31` | 🪦 legacy |
+| Nix unstable | `5.4.9` | 🪦 legacy |
 | Void | `5.4.9` | 🪦 legacy |
 | Alpine edge | `5.4.9` | 🪦 legacy |
 | openSUSE Tumbleweed | `5.4.8` | ⚠️ outdated |
@@ -92,4 +92,4 @@ Install metadata for lua lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:48:51Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:43:57Z._
