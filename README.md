@@ -14,13 +14,13 @@ x install lua
 
 ## Code insight
 
-Total: **37,108** lines of code across **105** files in the top 5 languages.
+Total: **37,107** lines of code across **105** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 20,369 | 4,283 | 3,678 | 40 |
-| Lua | 13,818 | 1,242 | 3,235 | 34 |
-| CHeader | 2,766 | 1,716 | 1,467 | 28 |
+| C | 20,369 | 4,277 | 3,676 | 40 |
+| Lua | 13,818 | 1,241 | 3,235 | 34 |
+| CHeader | 2,765 | 1,716 | 1,467 | 28 |
 | Makefile | 155 | 49 | 47 | 2 |
 | Markdown | 0 | 4 | 3 | 1 |
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.5.1` (2026-08-05)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-08
 
 ## Popularity
 
-- **Stars**: 10,499 · **Forks**: 2,032 · **Open issues**: 0 · **Contributors**: 6
+- **Stars**: 10,502 · **Forks**: 2,031 · **Open issues**: 0 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 128 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 5881
+- **Releases**: 128 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 5885
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 12 |
-| last60d | 2026-10-09 | 0 | 0 | 0 | 0 | 0 | 15 |
-| 90d | 2026-09-09 | 0 | 0 | 0 | 0 | 0 | 24 |
-| last180d | 2026-06-11 | 1 | 0 | 0 | 0 | 0 | 33 |
-| 360d | 2025-12-13 | 2 | 0 | 0 | 0 | 0 | 67 |
-| last720d | 2024-12-18 | 3 | 0 | 0 | 0 | 0 | 207 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 16 |
+| last60d | 2026-10-10 | 0 | 0 | 0 | 0 | 0 | 19 |
+| 90d | 2026-09-10 | 0 | 0 | 0 | 0 | 0 | 28 |
+| last180d | 2026-06-12 | 1 | 0 | 0 | 0 | 0 | 37 |
+| 360d | 2025-12-14 | 2 | 0 | 0 | 0 | 0 | 71 |
+| last720d | 2024-12-19 | 3 | 0 | 0 | 0 | 0 | 211 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for lua lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T10:43:59Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T10:57:46Z._
