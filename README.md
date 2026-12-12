@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,506 · **Forks**: 2,034 · **Open issues**: 0 · **Contributors**: 6
+- **Stars**: 10,506 · **Forks**: 2,035 · **Open issues**: 0 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -57,31 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 21 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 24 |
-| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 33 |
-| last180d | 2026-06-14 | 1 | 0 | 0 | 0 | 0 | 42 |
-| 360d | 2025-12-16 | 2 | 0 | 0 | 0 | 0 | 76 |
-| last720d | 2024-12-21 | 3 | 0 | 0 | 0 | 0 | 216 |
-
-## Distribution status
-
-Reported by **809** distros on [repology.org](https://repology.org/project/lua). **64** are ✅ on the latest upstream release, **217** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `5.4.9` | 🪦 legacy |
-| Debian 14 | `5.4.9` | 🪦 legacy |
-| Debian 13 | `5.4.7` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.5.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.4.6` | ⚠️ outdated |
-| Arch | `5.5.1` | ✅ latest |
-| Homebrew | `5.5.1` | ✅ latest |
-| Fedora rawhide | `5.5.1` | ✅ latest |
-| Nix unstable | `0.10.31` | 🪦 legacy |
-| Void | `5.4.9` | 🪦 legacy |
-| Alpine edge | `5.5.1` | ✅ latest |
-| openSUSE Tumbleweed | `5.4.8` | ⚠️ outdated |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 21 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 24 |
+| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 0 | 33 |
+| last180d | 2026-06-15 | 1 | 0 | 0 | 0 | 0 | 42 |
+| 360d | 2025-12-17 | 2 | 0 | 0 | 0 | 0 | 76 |
+| last720d | 2024-12-22 | 3 | 0 | 0 | 0 | 0 | 216 |
 
 ## Improve this data
 
@@ -92,4 +73,4 @@ Install metadata for lua lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:46:08Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:34:46Z._
