@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,538 · **Forks**: 2,040 · **Open issues**: 0 · **Contributors**: 6
+- **Stars**: 10,535 · **Forks**: 2,041 · **Open issues**: 0 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -57,16 +57,16 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 22 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 30 |
-| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 37 |
-| last180d | 2026-06-26 | 1 | 0 | 0 | 0 | 0 | 49 |
-| 360d | 2025-12-28 | 1 | 0 | 0 | 0 | 0 | 81 |
-| last720d | 2025-01-02 | 3 | 0 | 0 | 0 | 0 | 221 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 22 |
+| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 30 |
+| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 37 |
+| last180d | 2026-06-27 | 1 | 0 | 0 | 0 | 0 | 49 |
+| 360d | 2025-12-29 | 1 | 0 | 0 | 0 | 0 | 81 |
+| last720d | 2025-01-03 | 3 | 0 | 0 | 0 | 0 | 221 |
 
 ## Distribution status
 
-Reported by **807** distros on [repology.org](https://repology.org/project/lua). **64** are ✅ on the latest upstream release, **215** are ⚠️ on an older version.
+Reported by **813** distros on [repology.org](https://repology.org/project/lua). **64** are ✅ on the latest upstream release, **219** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -75,10 +75,10 @@ Reported by **807** distros on [repology.org](https://repology.org/project/lua).
 | Debian 13 | `5.4.7` | ⚠️ outdated |
 | Ubuntu 26.04 LTS | `5.5.0` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `5.4.6` | ⚠️ outdated |
-| Arch | `5.4.9` | 🪦 legacy |
+| Arch | `5.5.1` | ✅ latest |
 | Homebrew | `5.5.1` | ✅ latest |
 | Fedora rawhide | `5.5.1` | ✅ latest |
-| Nix unstable | `0.10.31` | 🪦 legacy |
+| Nix unstable | `5.4.9` | 🪦 legacy |
 | Void | `5.4.9` | 🪦 legacy |
 | Alpine edge | `5.4.9` | 🪦 legacy |
 | openSUSE Tumbleweed | `5.4.8` | ⚠️ outdated |
@@ -92,4 +92,4 @@ Install metadata for lua lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:44:36Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:47:16Z._
