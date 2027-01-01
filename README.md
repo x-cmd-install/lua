@@ -14,13 +14,13 @@ x install lua
 
 ## Code insight
 
-Total: **37,253** lines of code across **105** files in the top 5 languages.
+Total: **37,279** lines of code across **105** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 20,421 | 4,298 | 3,678 | 40 |
-| Lua | 13,903 | 1,255 | 3,254 | 34 |
-| CHeader | 2,774 | 1,726 | 1,468 | 28 |
+| C | 20,429 | 4,309 | 3,682 | 40 |
+| Lua | 13,917 | 1,255 | 3,256 | 34 |
+| CHeader | 2,778 | 1,726 | 1,469 | 28 |
 | Makefile | 155 | 49 | 47 | 2 |
 | Markdown | 0 | 4 | 3 | 1 |
 
@@ -43,26 +43,45 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.5.1` (2026-08-05)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 10,558 · **Forks**: 2,044 · **Open issues**: 0 · **Contributors**: 6
+- **Stars**: 10,559 · **Forks**: 2,044 · **Open issues**: 0 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 128 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 5898
+- **Releases**: 128 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 5903
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 17 |
-| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 30 |
-| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 37 |
-| last180d | 2026-07-04 | 1 | 0 | 0 | 0 | 0 | 49 |
-| 360d | 2026-01-05 | 1 | 0 | 0 | 0 | 0 | 78 |
-| last720d | 2025-01-10 | 3 | 0 | 0 | 0 | 0 | 219 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 22 |
+| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 35 |
+| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 42 |
+| last180d | 2026-07-05 | 1 | 0 | 0 | 0 | 0 | 54 |
+| 360d | 2026-01-06 | 1 | 0 | 0 | 0 | 0 | 83 |
+| last720d | 2025-01-11 | 3 | 0 | 0 | 0 | 0 | 220 |
+
+## Distribution status
+
+Reported by **817** distros on [repology.org](https://repology.org/project/lua). **67** are ✅ on the latest upstream release, **216** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `5.4.9` | 🪦 legacy |
+| Debian 14 | `5.4.9` | 🪦 legacy |
+| Debian 13 | `5.4.7` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `5.5.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `5.4.6` | ⚠️ outdated |
+| Arch | `5.5.1` | ✅ latest |
+| Homebrew | `5.5.1` | ✅ latest |
+| Fedora rawhide | `5.5.1` | ✅ latest |
+| Nix unstable | `5.4.9` | 🪦 legacy |
+| Void | `5.4.9` | 🪦 legacy |
+| Alpine edge | `5.4.9` | 🪦 legacy |
+| openSUSE Tumbleweed | `5.4.8` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +92,4 @@ Install metadata for lua lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T05:57:16Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:24:30Z._
