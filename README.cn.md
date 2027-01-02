@@ -47,7 +47,7 @@ x install lua
 
 ## 流行度
 
-- **Star**: 10,559 · **Fork**: 2,044 · **开放 issue**: 0 · **贡献者**: 6
+- **Star**: 10,562 · **Fork**: 2,044 · **开放 issue**: 0 · **贡献者**: 6
 
 ## 累计统计
 
@@ -57,31 +57,12 @@ x install lua
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 22 |
-| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 35 |
-| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 42 |
-| last180d | 2026-07-05 | 1 | 0 | 0 | 0 | 0 | 54 |
-| 360d | 2026-01-06 | 1 | 0 | 0 | 0 | 0 | 83 |
-| last720d | 2025-01-11 | 3 | 0 | 0 | 0 | 0 | 220 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/lua) 上共有 **817** 个发行版报告此项目。**67** 个 ✅ 已是最新上游版本，**216** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `5.4.9` | 🪦 legacy |
-| Debian 14 | `5.4.9` | 🪦 legacy |
-| Debian 13 | `5.4.7` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `5.5.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `5.4.6` | ⚠️ outdated |
-| Arch | `5.5.1` | ✅ latest |
-| Homebrew | `5.5.1` | ✅ latest |
-| Fedora rawhide | `5.5.1` | ✅ latest |
-| Nix unstable | `5.4.9` | 🪦 legacy |
-| Void | `5.4.9` | 🪦 legacy |
-| Alpine edge | `5.4.9` | 🪦 legacy |
-| openSUSE Tumbleweed | `5.4.8` | ⚠️ outdated |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 22 |
+| last60d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 35 |
+| 90d | 2026-10-04 | 0 | 0 | 0 | 0 | 0 | 42 |
+| last180d | 2026-07-06 | 1 | 0 | 0 | 0 | 0 | 54 |
+| 360d | 2026-01-07 | 1 | 0 | 0 | 0 | 0 | 83 |
+| last720d | 2025-01-12 | 3 | 0 | 0 | 0 | 0 | 220 |
 
 ## 改进这些数据
 
@@ -92,4 +73,4 @@ lua 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T06:24:31Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T05:47:53Z._
