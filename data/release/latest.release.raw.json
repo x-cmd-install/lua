@@ -43,14 +43,14 @@
   "body": "Lua release 5.5.1",
   "reactions": {
     "url": "https://api.github.com/repos/lua/lua/releases/365569501/reactions",
-    "total_count": 56,
-    "+1": 23,
+    "total_count": 60,
+    "+1": 24,
     "-1": 0,
     "laugh": 0,
-    "hooray": 16,
+    "hooray": 17,
     "confused": 0,
-    "heart": 13,
-    "rocket": 1,
+    "heart": 14,
+    "rocket": 2,
     "eyes": 3
   }
 }
